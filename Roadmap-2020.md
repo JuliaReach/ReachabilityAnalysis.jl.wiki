@@ -9,3 +9,6 @@ This page collects links (mainly from [Reachability.jl](https://github.com/Julia
 
 - XFZ18
     - [ ] https://github.com/JuliaReach/Reachability.jl/pull/502
+
+- GLGM06
+    - [ ] https://github.com/JuliaReach/Reachability.jl/issues/626
