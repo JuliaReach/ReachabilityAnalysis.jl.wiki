@@ -12,4 +12,4 @@ This page collects links (mainly from [Reachability.jl](https://github.com/Julia
 
 - GLGM06
     - [ ] https://github.com/JuliaReach/Reachability.jl/issues/626
-    - [ ] https://github.com/JuliaReach/Reachability.jl/pull/713/files
+    - [x] https://github.com/JuliaReach/Reachability.jl/pull/713/files
