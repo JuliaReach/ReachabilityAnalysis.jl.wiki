@@ -18,3 +18,7 @@
 ## Linear Algebra
 
 - [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
+
+## Code introspection
+
+- [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) view Julia syntax trees as a graph.
