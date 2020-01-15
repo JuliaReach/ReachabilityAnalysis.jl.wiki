@@ -6,3 +6,6 @@ This page collects links (mainly from [Reachability.jl](https://github.com/Julia
 
 - Variable time-step
     - [ ] https://github.com/JuliaReach/Reachability.jl/issues/231
+
+- XFZ18
+    - [ ] https://github.com/JuliaReach/Reachability.jl/pull/502
