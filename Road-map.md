@@ -1,0 +1,8 @@
+This page collects links (mainly from [Reachability.jl](https://github.com/JuliaReach/Reachability.jl)) that we have as a road-map for further work.
+ 
+## User interface
+
+## Algorithms
+
+- Variable time-step
+    - [ ] https://github.com/JuliaReach/Reachability.jl/issues/231
