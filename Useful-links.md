@@ -8,3 +8,4 @@
 ### Julia packages
  
 - [SafeTestsets](https://github.com/YingboMa/SafeTestsets.jl)
+- [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
