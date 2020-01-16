@@ -21,8 +21,8 @@
 
 ## Code introspection
 
-- [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) view Julia syntax trees as a graph.
-
+- [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) (view Julia syntax trees as a graph)
+- [Flatten.jl](https://github.com/rafaqz/Flatten.jl) (type queries)
 ## Macros
 
 - [ExprTools](https://github.com/invenia/ExprTools.jl)
