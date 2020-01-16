@@ -23,8 +23,15 @@
 
 - [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) (view Julia syntax trees as a graph)
 - [Flatten.jl](https://github.com/rafaqz/Flatten.jl) (type queries)
+
 ## Macros
 
 - [ExprTools](https://github.com/invenia/ExprTools.jl)
 - MacroTools
 - Espresso
+
+## DSL
+
+- ModelingToolkit
+- [Sims.jl](https://github.com/tshort/Sims.jl)
+- [Modia.jl](https://github.com/ModiaSim/Modia.jl)
