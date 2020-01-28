@@ -14,6 +14,16 @@
 
 ## Hamilton-Jacobi
 
+## SOS
+
+Tags: underapproximate, underapproximating, polynomial, semidefinite programming.
+
+- https://github.com/JuliaReach/Reachability.jl/issues/416
+- https://dl.acm.org/citation.cfm?id=3178133
+- http://lcs.ios.ac.cn/~znj/papers/HSCC2018b.pdf
+- https://arxiv.org/abs/1903.07274
+- https://arxiv.org/pdf/1903.05311.pdf
+
 ## Interval methods
 
 - https://hal.archives-ouvertes.fr/hal-01650701/document
