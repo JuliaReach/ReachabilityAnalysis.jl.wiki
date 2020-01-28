@@ -9,3 +9,7 @@
 ## Bernstein methods
 
 - https://dl.acm.org/doi/10.1145/2883817.2883838
+
+## Linear HA
+
+- https://ris.utwente.nl/ws/files/116654630/paper3_acm.pdf
