@@ -8,6 +8,8 @@
 - [Hosting documentation. Documenter help](https://juliadocs.github.io/Documenter.jl/v0.24/man/hosting/#Hosting-Documentation-1).
 - [Documenter showcase](https://juliadocs.github.io/Documenter.jl/v0.24/showcase/#Doctest-showcase-1).
 - [SafeTestsets](https://github.com/YingboMa/SafeTestsets.jl)
+- [latex_symbols.jl](https://github.com/JuliaLang/julia/blob/master/stdlib/REPL/src/latex_symbols.jl)
+- [Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/)
 
 ### Calculus
 
