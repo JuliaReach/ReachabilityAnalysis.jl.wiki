@@ -38,3 +38,4 @@
 - [ModelingToolkit](https://github.com/JuliaDiffEq/ModelingToolkit.jl)
 - [Sims.jl](https://github.com/tshort/Sims.jl)
 - [Modia.jl](https://github.com/ModiaSim/Modia.jl)
+- [Symbolics.jl](https://github.com/MasonProtter/Symbolics.jl)
