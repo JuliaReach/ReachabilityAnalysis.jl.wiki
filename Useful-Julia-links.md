@@ -10,6 +10,7 @@
 - [SafeTestsets](https://github.com/YingboMa/SafeTestsets.jl)
 - [latex_symbols.jl](https://github.com/JuliaLang/julia/blob/master/stdlib/REPL/src/latex_symbols.jl)
 - [Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/)
+- [Literate.jl](https://github.com/fredrikekre/Literate.jl)
 
 ### Calculus
 
