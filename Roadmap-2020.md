@@ -18,4 +18,8 @@ This page collects links (mainly from [Reachability.jl](https://github.com/Julia
     - [Alexandre Goldsztejn publications](https://scholar.google.com/citations?hl=es&user=knvZjVwAAAAJ&view_op=list_works&sortby=pubdate) on Google Scholar
     - https://dl.acm.org/doi/10.1016/j.entcs.2008.12.033
     - http://goldsztejn.com/publications/RC2016.pdf
+
+### Underapproximations
+
+- https://arxiv.org/pdf/2002.04086.pdf
     
