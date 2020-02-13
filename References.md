@@ -4,6 +4,8 @@
 
 ## Support functions
 
+- https://arxiv.org/pdf/2002.04086.pdf
+
 ## Zonotopes
 
 ## Polynomial zonotopes
