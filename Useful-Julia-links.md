@@ -40,3 +40,4 @@
 - [Sims.jl](https://github.com/tshort/Sims.jl)
 - [Modia.jl](https://github.com/ModiaSim/Modia.jl)
 - [Symbolics.jl](https://github.com/MasonProtter/Symbolics.jl)
+- [ModelKit.jl](https://github.com/saschatimme/ModelKit.jl/)
