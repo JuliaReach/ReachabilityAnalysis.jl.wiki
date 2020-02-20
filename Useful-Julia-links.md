@@ -23,6 +23,7 @@
 
 - [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
 - [Padded matrices](https://github.com/chriselrod/PaddedMatrices.jl)
+- [Block arrays](https://github.com/JuliaArrays/BlockArrays.jl)
 
 ## Code introspection
 
