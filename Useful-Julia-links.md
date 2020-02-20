@@ -19,11 +19,12 @@
 - https://github.com/JuliaDiff/FiniteDiff.jl
 - https://github.com/JuliaMath/Calculus.jl
 
-## Linear Algebra
+## Algebra
 
 - [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
 - [Padded matrices](https://github.com/chriselrod/PaddedMatrices.jl)
 - [Block arrays](https://github.com/JuliaArrays/BlockArrays.jl)
+- [RecursiveArrayTools](https://github.com/JuliaDiffEq/RecursiveArrayTools.jl)
 
 ## Code introspection
 
