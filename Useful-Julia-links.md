@@ -22,6 +22,7 @@
 ## Linear Algebra
 
 - [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
+- [Padded matrices](https://github.com/chriselrod/PaddedMatrices.jl)
 
 ## Code introspection
 
