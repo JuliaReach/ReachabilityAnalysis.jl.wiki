@@ -1,7 +1,8 @@
-## Differential equations
+## Differential equations & numerical simulations
 
 - [DifferentialEquations.jl webpage](https://juliadiffeq.org/)
 - [DifferentialEquations.jl documentation](https://docs.juliadiffeq.org/dev/index.html)
+- [Mera.jl](https://github.com/ManuelBehrendt/Mera.jl)
 
 ## Documentation
 
