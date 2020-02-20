@@ -41,3 +41,8 @@
 - [Modia.jl](https://github.com/ModiaSim/Modia.jl)
 - [Symbolics.jl](https://github.com/MasonProtter/Symbolics.jl)
 - [ModelKit.jl](https://github.com/saschatimme/ModelKit.jl/)
+
+## API
+
+- https://github.com/jw3126/ArgCheck.jl
+- https://simeonschaub.github.io/OptionalArgChecks.jl/dev/
