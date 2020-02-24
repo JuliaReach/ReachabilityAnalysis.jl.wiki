@@ -3,6 +3,8 @@
 - [DifferentialEquations.jl webpage](https://juliadiffeq.org/)
 - [DifferentialEquations.jl documentation](https://docs.juliadiffeq.org/dev/index.html)
 - [Mera.jl](https://github.com/ManuelBehrendt/Mera.jl)
+- [Jusdl.jl](https://github.com/zekeriyasari/Jusdl.jl)
+- DynamicalSystems.jl
 
 ## Documentation
 
