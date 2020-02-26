@@ -39,5 +39,9 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 - https://ris.utwente.nl/ws/files/116654630/paper3_acm.pdf
 
 
+## Differential inclusions
+
+- https://arxiv.org/abs/2001.11330
+
 
 
