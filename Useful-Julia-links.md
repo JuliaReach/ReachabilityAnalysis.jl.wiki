@@ -28,6 +28,7 @@
 - [Padded matrices](https://github.com/chriselrod/PaddedMatrices.jl)
 - [Block arrays](https://github.com/JuliaArrays/BlockArrays.jl)
 - [RecursiveArrayTools](https://github.com/JuliaDiffEq/RecursiveArrayTools.jl)
+- [Gaius](https://github.com/MasonProtter/Gaius.jl)
 
 ## Code introspection
 
