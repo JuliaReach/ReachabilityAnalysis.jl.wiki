@@ -16,7 +16,7 @@
 - [Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/)
 - [Literate.jl](https://github.com/fredrikekre/Literate.jl)
 
-### Calculus
+## Calculus
 
 - https://github.com/JuliaDiff/ForwardDiff.jl
 - https://github.com/JuliaDiff/FiniteDiff.jl
