@@ -54,3 +54,7 @@
 
 - https://github.com/jw3126/ArgCheck.jl
 - https://simeonschaub.github.io/OptionalArgChecks.jl/dev/
+
+## Other
+
+- https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl
