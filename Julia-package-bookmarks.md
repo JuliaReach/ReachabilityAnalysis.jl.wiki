@@ -30,11 +30,12 @@
 - [RecursiveArrayTools](https://github.com/JuliaDiffEq/RecursiveArrayTools.jl)
 - [Gaius](https://github.com/MasonProtter/Gaius.jl)
 
-## Code introspection
+## Code introspection & Profiling
 
 - [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) (view Julia syntax trees as a graph)
 - [Flatten.jl](https://github.com/rafaqz/Flatten.jl) (type queries)
 - [ProfileVega.jl](https://github.com/davidanthoff/ProfileVega.jl)
+- https://github.com/KristofferC/TimerOutputs.jl
 
 ## Macros
 
