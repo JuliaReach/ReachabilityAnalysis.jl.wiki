@@ -35,7 +35,8 @@
 - [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) (view Julia syntax trees as a graph)
 - [Flatten.jl](https://github.com/rafaqz/Flatten.jl) (type queries)
 - [ProfileVega.jl](https://github.com/davidanthoff/ProfileVega.jl)
-- https://github.com/KristofferC/TimerOutputs.jl
+- [TimerOutputs.jl](https://github.com/KristofferC/TimerOutputs.jl)
+- [Traceur.jl](https://github.com/JunoLab/Traceur.jl)
 
 ## Macros
 
