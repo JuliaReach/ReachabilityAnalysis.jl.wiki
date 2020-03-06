@@ -1,9 +1,14 @@
 ## Questions
 
-### Traces / ensemble simulations
+### Ensemble simulations
 
-- https://discourse.julialang.org/t/solving-and-ode-system-starting-from-different-initial-points/35480
 - https://docs.juliadiffeq.org/latest/features/ensemble/
 
+### Tutorials
 
 - https://sam-dolan.staff.shef.ac.uk/mas212/notebooks/ODE_Example.html
+
+### ODEs
+
+- https://discourse.julialang.org/t/solving-and-ode-system-starting-from-different-initial-points/35480
+- https://discourse.julialang.org/t/second-order-differential-equation-blows-up-numerically-and-i-have-no-clue-why-any-ideas/34427/5
