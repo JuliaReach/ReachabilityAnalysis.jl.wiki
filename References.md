@@ -45,3 +45,7 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 
 
+## Other
+
+- https://arxiv.org/abs/2001.00080
+- https://link.springer.com/chapter/10.1007/978-3-030-41131-2_6
