@@ -66,3 +66,8 @@
 - https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl
 - https://github.com/eschnett/SIMD.jl
 - https://etymoio.github.io/EvolvingGraphs.jl/latest/
+
+## Traits
+
+- https://github.com/schlichtanders/Traits.jl
+- https://github.com/mauro3/SimpleTraits.jl
