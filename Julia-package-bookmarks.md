@@ -29,6 +29,7 @@
 - [Block arrays](https://github.com/JuliaArrays/BlockArrays.jl)
 - [RecursiveArrayTools](https://github.com/JuliaDiffEq/RecursiveArrayTools.jl)
 - [Gaius](https://github.com/MasonProtter/Gaius.jl)
+- [ElasticArrays](https://github.com/JuliaArrays/ElasticArrays.jl)
 
 ## Code introspection & Profiling
 
