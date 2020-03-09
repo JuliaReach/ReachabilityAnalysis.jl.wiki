@@ -67,6 +67,9 @@
 - https://github.com/JuliaReinforcementLearning/ReinforcementLearning.jl
 - https://github.com/eschnett/SIMD.jl
 - https://etymoio.github.io/EvolvingGraphs.jl/latest/
+- Memoization
+    - https://discourse.julialang.org/t/memoization-performance/26361
+    - https://gist.github.com/tk3369/877c2c60f41f6b0941e76e977e916192
 
 ## Traits
 
