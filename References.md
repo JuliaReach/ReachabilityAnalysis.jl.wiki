@@ -49,3 +49,11 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - https://arxiv.org/abs/2001.00080
 - https://link.springer.com/chapter/10.1007/978-3-030-41131-2_6
+
+## Neural Networks
+
+- https://arxiv.org/pdf/2003.01226.pdf
+
+## Possible applications
+
+- https://arxiv.org/pdf/2003.02957.pdf
