@@ -8,6 +8,8 @@
 
 ## Zonotopes
 
+- http://ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2006a.pdf
+
 ## Polynomial zonotopes
 
 - https://arxiv.org/abs/1901.01780
