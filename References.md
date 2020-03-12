@@ -15,7 +15,7 @@
 - https://arxiv.org/abs/1901.01780
 
 ## Taylor models
-
+http://ceur-ws.org/Vol-2560/paper26.pdf
 ## Hamilton-Jacobi
 
 ## SOS
@@ -56,6 +56,12 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - https://arxiv.org/pdf/2003.01226.pdf
 
-## Possible applications
+## Conformance testing
+
+- http://ceur-ws.org/Vol-2560/paper26.pdf
+
+## Other
 
 - https://arxiv.org/pdf/2003.02957.pdf
+
+
