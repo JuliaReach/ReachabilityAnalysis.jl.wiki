@@ -60,8 +60,8 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - http://ceur-ws.org/Vol-2560/paper26.pdf
 
-## Other
+## Other applications
 
 - https://arxiv.org/pdf/2003.02957.pdf
-
+- https://arxiv.org/pdf/2003.02905.pdf
 
