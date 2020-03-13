@@ -55,6 +55,9 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 ## Neural Networks
 
 - https://arxiv.org/pdf/2003.01226.pdf
+- https://arxiv.org/abs/1610.06940
+- https://arxiv.org/abs/1903.06758
+- https://arxiv.org/pdf/2001.03662.pdf
 
 ## Conformance testing
 
