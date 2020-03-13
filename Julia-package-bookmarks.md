@@ -22,6 +22,12 @@
 - https://github.com/JuliaDiff/FiniteDiff.jl
 - https://github.com/JuliaMath/Calculus.jl
 
+### More on differentiation
+
+- https://discourse.julialang.org/t/am-i-using-diffresults-jl-correctly/35894
+- https://discourse.julialang.org/t/a-way-to-obtain-the-value-and-derivatives-with-forwarddiff/22862
+- http://www.juliadiff.org/DiffResults.jl/latest/
+
 ## Algebra
 
 - [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
