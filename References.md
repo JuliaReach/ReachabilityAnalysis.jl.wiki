@@ -46,11 +46,12 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 - https://arxiv.org/abs/2001.11330
 
 
-
 ## Other
 
 - https://arxiv.org/abs/2001.00080
 - https://link.springer.com/chapter/10.1007/978-3-030-41131-2_6
+- https://arxiv.org/abs/2003.05617
+- https://arxiv.org/abs/2003.05912
 
 ## Neural Networks
 
@@ -68,4 +69,8 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - https://arxiv.org/pdf/2003.02957.pdf
 - https://arxiv.org/pdf/2003.02905.pdf
+
+## Delay Differential Equations
+
+- http://lcs.ios.ac.cn/~znj/papers/Over__and_Under_Approximating_Reach_Sets_for_Perturbed_Delay_Differential_Equations__TAC-2020-1.pdf
 
