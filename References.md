@@ -39,6 +39,8 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 ## Interval methods
 
 - https://hal.archives-ouvertes.fr/hal-01650701/document
+- https://www.ennoruijters.nl/imrmc.pdf
+
 
 ## Bernstein methods
 
@@ -85,5 +87,7 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 ---
 
 - https://ieeexplore.ieee.org/abstract/document/8984475
+- https://arxiv.org/abs/2001.11330
+- https://link.springer.com/chapter/10.1007/978-3-030-41131-2_6-
+- https://www.cs.cmu.edu/afs/cs/user/reids/www/verification/index.html
 - 
-
