@@ -9,6 +9,9 @@
 ## Zonotopes
 
 - http://ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2006a.pdf
+- http://www.lsv.fr/~fribourg/MPRI_2019_Girard_Zonotopes.pdf
+- http://khalilghorbal.info/assets/pdf/papers/cav2010.pdf
+- 
 
 ## Polynomial zonotopes
 
@@ -78,4 +81,9 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 ## Delay Differential Equations
 
 - http://lcs.ios.ac.cn/~znj/papers/Over__and_Under_Approximating_Reach_Sets_for_Perturbed_Delay_Differential_Equations__TAC-2020-1.pdf
+
+---
+
+- https://ieeexplore.ieee.org/abstract/document/8984475
+- 
 
