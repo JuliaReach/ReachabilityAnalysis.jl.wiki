@@ -16,7 +16,12 @@
 
 ## Taylor models
 http://ceur-ws.org/Vol-2560/paper26.pdf
+
 ## Hamilton-Jacobi
+
+## Underapprox
+
+- https://arxiv.org/pdf/2002.04086.pdf
 
 ## SOS
 
