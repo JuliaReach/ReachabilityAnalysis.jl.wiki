@@ -57,6 +57,9 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - https://arxiv.org/abs/2001.11330
 
+## Hybrid
+
+- https://www.researchgate.net/publication/318857410_Time-Triggered_Conversion_of_Guards_for_Reachability_Analysis_of_Hybrid_Automata
 
 ## Other
 
