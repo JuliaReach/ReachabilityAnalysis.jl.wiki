@@ -40,7 +40,9 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - https://hal.archives-ouvertes.fr/hal-01650701/document
 - https://www.ennoruijters.nl/imrmc.pdf
-
+- https://ieeexplore.ieee.org/abstract/document/6225315
+- https://ieeexplore.ieee.org/abstract/document/7353640
+- https://www.ennoruijters.nl/imrmc.pdf
 
 ## Bernstein methods
 
@@ -79,6 +81,7 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - https://arxiv.org/pdf/2003.02957.pdf
 - https://arxiv.org/pdf/2003.02905.pdf
+- https://dl.acm.org/doi/abs/10.1145/996566.996790
 
 ## Delay Differential Equations
 
