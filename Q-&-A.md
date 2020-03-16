@@ -15,3 +15,4 @@
 - https://discourse.julialang.org/t/running-simulations-over-range-of-parameters/35573/13
 - https://discourse.julialang.org/t/differentialequations-sanity-check/35517
 - https://github.com/JuliaDiffEq/OrdinaryDiffEq.jl/issues/1060
+- https://discourse.julialang.org/t/plot-sol-with-time-transformation/34696
