@@ -86,6 +86,9 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 - https://arxiv.org/pdf/2003.02905.pdf
 - https://dl.acm.org/doi/abs/10.1145/996566.996790
 - https://arxiv.org/pdf/1904.02765.pdf
+- https://arxiv.org/pdf/2002.04192.pdf
+- http://www.i6.in.tum.de/Main/Publications/Elguindy2017b.pdf
+- 
 
 ## Delay Differential Equations
 
@@ -97,4 +100,5 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 - https://arxiv.org/abs/2001.11330
 - https://link.springer.com/chapter/10.1007/978-3-030-41131-2_6-
 - https://www.cs.cmu.edu/afs/cs/user/reids/www/verification/index.html
-- 
+- http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.538.9218&rep=rep1&type=pdf
+
