@@ -119,3 +119,4 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 - https://hal.archives-ouvertes.fr/hal-02505237/document
 - https://ieeexplore.ieee.org/abstract/document/9029572
 - https://ieeexplore.ieee.org/abstract/document/9028932
+- https://arxiv.org/pdf/2003.07798.pdf
