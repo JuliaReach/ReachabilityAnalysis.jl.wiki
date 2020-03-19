@@ -113,3 +113,9 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 - https://www.cs.cmu.edu/afs/cs/user/reids/www/verification/index.html
 - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.538.9218&rep=rep1&type=pdf
 
+- https://ieeexplore.ieee.org/abstract/document/9030138
+- https://ieeexplore.ieee.org/abstract/document/9030021
+- https://ieeexplore.ieee.org/abstract/document/9030105
+- https://hal.archives-ouvertes.fr/hal-02505237/document
+- https://ieeexplore.ieee.org/abstract/document/9029572
+- https://ieeexplore.ieee.org/abstract/document/9028932
