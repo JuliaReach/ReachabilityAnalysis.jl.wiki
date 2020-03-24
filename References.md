@@ -83,9 +83,11 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 - https://arxiv.org/pdf/2003.01226.pdf
 - https://arxiv.org/abs/1610.06940
-- https://arxiv.org/abs/1903.06758
+- [Algorithms for verifying deep neural networks](https://arxiv.org/abs/1903.06758)
 - https://arxiv.org/pdf/2001.03662.pdf
 - http://qav.comlab.ox.ac.uk/papers/hkww17.pdf
+- [Fast neural network verification via shadow prices](https://arxiv.org/pdf/1902.07247.pdf). See also the post in [AI-facebook](https://ai.facebook.com/blog/faster-more-efficient-neural-network-verification/).
+
 
 ## Conformance testing
 
