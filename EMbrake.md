@@ -7,13 +7,13 @@
 
 ### Flowpipe computation
 
-|       | Alg. |Jitter|Runtime(s) |   Allocs(GB)  | width(I[end])  | width(x[end]) |
-|-------|--|-----------|--|---------|----------------------|------------------------- |
-|no pv| `G(δ=1e-8)`|No| 25| 4.7 |||
-|pv 1| `A(δ=1e-8)` |  |||
-|| `A(δ=1e-8)` |  |||
-|pv 2| `A(δ=1e-8)` |  |||
-|| `A(δ=1e-8)` |  |||
+|       | Alg. |Jitter|Runtime(s) |   Allocs(GB)  | w(I[end])  | w(x[end]) |n° sets|
+|-------|--|-----------|--|---------|----------------------|------------------------- |----|
+|no pv| `G(δ=1e-8)`|No| 25| 4.7 |||9.9e6|
+|pv 1| `A(δ=1e-8)` |  ||||
+|| `A(δ=1e-8)` |  ||||
+|pv 2| `A(δ=1e-8)` |  ||||
+|| `A(δ=1e-8)` |  ||||
 
 - In all cases, `Tsample = 1e-4`
 - Final width: defined as the width of the final set projected to variable `I` (current).
