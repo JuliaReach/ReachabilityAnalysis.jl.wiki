@@ -7,7 +7,7 @@
 
 ### Flowpipe computation
 
-|       | Alg. |Jitter|Runtime(s) |   Allocs  | width(I[end])  | width(x[end]) |
+|       | Alg. |Jitter|Runtime(s) |   Allocs(GB)  | width(I[end])  | width(x[end]) |
 |-------|--|-----------|--|---------|----------------------|------------------------- |
 |No p.v.| `GLGM06(δ=1e-8)`|No| |  |||
 |p.v. 1| `ASB07(δ=1e-8)` |  |||
