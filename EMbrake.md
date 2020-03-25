@@ -8,7 +8,7 @@
 
 ### Flowpipe computation
 
-|       | Alg. |Jitter|Runtime(s) |   Allocs(GB)  | w(I[end])  | w(x[end]) |n° sets|
+|       | Alg. |Jitter|Runtime(s) |   Allocs(GB)  | w(I[end])  | w(x[end]) |n°s|
 |-------|--|-----------|--|---------|----------------------|------------------------- |----|
 |no pv| `G(δ=1e-8)`|No| 25| 4.7 |||9.9e6|
 |pv 1| `A(δ=1e-8)` |  ||||
@@ -22,6 +22,7 @@
 - p.v. 2: parameter variation changing all constants associated to physical variables by +-5% w.r.t. their nominal values
 - `G` means `GLGM06`
 - `A` means `ASB07`
+- n°s: number of sets
 
 ### Property verification
 
