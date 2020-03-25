@@ -11,7 +11,9 @@
 |-------|--|-----------|--|---------|----------------------|------------------------- |
 |No p.v.| `G(δ=1e-8)`|No| |  |||
 |p.v. 1| `A(δ=1e-8)` |  |||
+|| `A(δ=1e-8)` |  |||
 |p.v. 2| `A(δ=1e-8)` |  |||
+|| `A(δ=1e-8)` |  |||
 
 - In all cases, `Tsample = 1e-4`
 - Final width: defined as the width of the final set projected to variable `I` (current).
