@@ -9,7 +9,7 @@
 
 |       | Alg. |Jitter|Runtime(s) |   Allocs  | width(I[end])  | width(x[end]) |
 |-------|--|-----------|--|---------|----------------------|------------------------- |
-|No p.v.| `GLGM06(delta=1e-8)`|No jitter|xxx |  |||
+|No p.v.| `GLGM06(δ=1e-8)`|No jitter|xxx |  |||
 |p.v. 1| xxx |  |||
 |p.v. 2| xxx |  |||
 
