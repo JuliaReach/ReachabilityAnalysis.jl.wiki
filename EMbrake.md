@@ -2,6 +2,7 @@
 
 - Use `mforets/EMbrake` branch in LazySets.
 - Models: `include("/home/mforets/.julia/dev/ReachabilityAnalysis/test/models/hybrid/embrake.jl")`
+- Notebook: https://nbviewer.jupyter.org/github/mforets/escritoire/tree/master/2020/Week13/
 
 ## Results
 
