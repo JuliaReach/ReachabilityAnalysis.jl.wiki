@@ -1,6 +1,7 @@
 ### References
 
 - https://www.ijidonline.com/article/S1201-9712(20)30117-X/fulltext
+- https://arxiv.org/abs/2002.05850
 - https://discourse.julialang.org/t/modelling-covid-19-in-julia-and-plotting-agentbasedmodels-on-arbitrary-networks/36005
 - https://discourse.julialang.org/t/my-crude-attempt-at-the-sir-model/33919/29
 - https://discourse.julialang.org/t/simple-seir-model-for-simulating-covid-19-outbreak/35854
