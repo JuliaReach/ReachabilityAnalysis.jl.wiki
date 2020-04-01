@@ -8,7 +8,7 @@
 
 ### Flowpipe computation
 
-|       | Alg. |Jitter|Runtime(s) |   Allocs(GB)  | w(I[end])  | w(x[end]) |n°s|
+|       | Alg. |Jitter|Run(s) |   Allocs(GB)  | w(I[end])  | w(x[end]) |n°s|
 |-------|--|-----------|--|---------|----------------------|------------------------- |----|
 |nopv| `G(δ=1e-8)`|No| 6.2| 4.9 |||10010000|
 |pv1| `A(δ=1e-8)` |  ||||
