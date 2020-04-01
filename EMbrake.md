@@ -13,9 +13,9 @@
 |nopv| `G(δ=1e-8)`|no| 2.9| 4.9GB |||10010000|
 |nopv| `G(δ=1e-8)`|ζ=1e-7|3.156 s| 4.99GB|||9999990|
 |pv1| `A(δ=1e-8)` |no  ||||
-|| `A(δ=1e-8)` |  |ζ=1e-7|||
+|| `A(δ=1e-8)` |  ζ=1e-7||||
 |pv2| `A(δ=1e-8)` |no  ||||
-|| `A(δ=1e-8)` |  |ζ=1e-7|||
+|| `A(δ=1e-8)` | ζ=1e-7 ||||
 
 - In all cases, `Tsample = 1e-4`
 - Final width: defined as the width of the final set projected to variable `I` (current).
