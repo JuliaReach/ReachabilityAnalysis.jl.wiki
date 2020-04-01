@@ -7,6 +7,7 @@
 - https://discourse.julialang.org/t/simple-seir-model-for-simulating-covid-19-outbreak/35854
 - https://github.com/berndblasius/Covid19/blob/master/src/Wang_SEIAHR.jl
 - https://discourse.julialang.org/t/loading-covid-19-csv-data/35820
+- https://github.com/Emmanuel-R8/COVID-19-Julia
 
 ### Notebook
 
