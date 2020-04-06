@@ -1,6 +1,6 @@
 ## Notes
 
-- Use `mforets/EMbrake` branch in LazySets.
+- Use `mforets/RA` branch in LazySets.
 - Models: [embrake.jl](https://github.com/mforets/ReachabilityAnalysis.jl/blob/master/test/models/hybrid/embrake.jl) in the tests folder
 - Notebook: [Verif_EMBrake](https://github.com/mforets/escritoire/blob/master/2020/Week14/Verif_EMBrake.ipynb)
 
