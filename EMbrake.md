@@ -29,12 +29,12 @@ Other data:
 
 |       | Alg. |w(I[end])  | w(x[end]) |n°s|
 |-------|--|-----------|--|---------|
-|nopv| `G(δ=1e-8, max_order=10)`| | | 10010000|
-|nopv| `G(δ=1e-8, max_order=10)`| | | 9999990|
-|pv1| `A(δ=1e-8, max_order=2)` | | | |
-|| `A(δ=1e-8, max_order=2)` | | | |
-|pv2| `A(δ=1e-8, max_order=2)` | | | |
-|| `A(δ=1e-8, max_order=2)` | | | |
+|nopv| `GLGM06(δ=1e-8, max_order=10)`|1.369| 7.34e-5| 10010000|
+|nopv| `GLGM06(δ=1e-8, max_order=10)`| | | 9999990|
+|pv1| `ASB07(δ=1e-8, max_order=2)` | | | |
+|| `ASB07(δ=1e-8, max_order=2)` | | | |
+|pv2| `ASB07(δ=1e-8, max_order=2)` | | | |
+|| `ASB07(δ=1e-8, max_order=2)` | | | |
 
 ### Property verification
 
