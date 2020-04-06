@@ -27,14 +27,14 @@
 
 Other data:
 
-|       | Alg. |w(I[end])  | w(x[end]) |n°s|
-|-------|--|-----------|--|---------|
-|nopv| `GLGM06(δ=1e-8, max_order=10)`|1.369| 7.34e-5| 10010000|
-|nopv| `GLGM06(δ=1e-8, max_order=10)`| | | 9999990|
-|pv1| `ASB07(δ=1e-8, max_order=2)` | | | |
-|| `ASB07(δ=1e-8, max_order=2)` | | | |
-|pv2| `ASB07(δ=1e-8, max_order=2)` | | | |
-|| `ASB07(δ=1e-8, max_order=2)` | | | |
+|       | Alg. |Jitter|w(I[end])  | w(x[end]) |n°s|
+|-------|--|-------|----|--|---------|
+|nopv| `GLGM06(δ=1e-8, max_order=10)`|no|1.369| 7.34e-5| 10010000|
+|nopv| `GLGM06(δ=1e-8, max_order=10)`|ζ=1e-7| | | 9999990|
+|pv1| `ASB07(δ=1e-8, max_order=2)` |no| | | |
+|| `ASB07(δ=1e-8, max_order=2)` | ζ=1e-7|| | |
+|pv2| `ASB07(δ=1e-8, max_order=2)` |no| | | |
+|| `ASB07(δ=1e-8, max_order=2)` |ζ=1e-7 || | |
 
 ### Property verification
 
