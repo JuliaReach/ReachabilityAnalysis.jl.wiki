@@ -11,7 +11,7 @@
 |       | Alg. |Jitter|Run(s) |   Alloc  | 
 |-------|--|-----------|--|---------|
 |nopv| `GLGM06(δ=1e-8, max_order=3)`|no| 4.7| 4.9GB |
-|nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7|3.156 s| 4.99GB|
+|nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7|4.64 s| 4.99GB|
 |pv1| `ASB07(δ=1e-8, max_order=2)` |no  |NA||
 || `ASB07(δ=1e-8, max_order=2)` |  ζ=1e-7|NA||
 |pv2| `ASB07(δ=1e-8, max_order=2)` |no  |NA||
