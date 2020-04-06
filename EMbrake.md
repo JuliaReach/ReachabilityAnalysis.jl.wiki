@@ -25,5 +25,16 @@
 - `A` means `ASB07`
 - n°s: number of sets
 
+Other data:
+
+|       | Alg. |w(I[end])  | w(x[end]) |n°s|
+|-------|--|-----------|--|---------|
+|nopv| `G(δ=1e-8, max_order=10)`| | | 10010000|
+|nopv| `G(δ=1e-8, max_order=10)`| | | 9999990|
+|pv1| `A(δ=1e-8, max_order=2)` | | | |
+|| `A(δ=1e-8, max_order=2)` | | | |
+|pv2| `A(δ=1e-8, max_order=2)` | | | |
+|| `A(δ=1e-8, max_order=2)` | | | |
+
 ### Property verification
 
