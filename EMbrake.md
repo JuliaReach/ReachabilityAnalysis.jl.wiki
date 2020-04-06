@@ -8,14 +8,14 @@
 
 ### Flowpipe computation
 
-|       | Alg. |Jitter|Run(s) |   Alloc  | w(I[end])  | w(x[end]) |n°s|
-|-------|--|-----------|--|---------|----------------------|------------------------- |----|
-|nopv| `G(δ=1e-8, max_order=10)`|no| 2.9| 4.9GB |||10010000|
-|nopv| `G(δ=1e-8, max_order=10)`|ζ=1e-7|3.156 s| 4.99GB|||9999990|
-|pv1| `A(δ=1e-8, max_order=2)` |no  |NA|||
-|| `A(δ=1e-8, max_order=2)` |  ζ=1e-7|NA|||
-|pv2| `A(δ=1e-8, max_order=2)` |no  |NA|||
-|| `A(δ=1e-8, max_order=2)` | ζ=1e-7 |NA|||
+|       | Alg. |Jitter|Run(s) |   Alloc  | 
+|-------|--|-----------|--|---------|----------------------|
+|nopv| `G(δ=1e-8, max_order=10)`|no| 2.9| 4.9GB |
+|nopv| `G(δ=1e-8, max_order=10)`|ζ=1e-7|3.156 s| 4.99GB|
+|pv1| `A(δ=1e-8, max_order=2)` |no  |NA||
+|| `A(δ=1e-8, max_order=2)` |  ζ=1e-7|NA||
+|pv2| `A(δ=1e-8, max_order=2)` |no  |NA||
+|| `A(δ=1e-8, max_order=2)` | ζ=1e-7 |NA||
 
 - In all cases, `Tsample = 1e-4`
 - Final width: defined as the width of the final set projected to variable `I` (current).
