@@ -30,7 +30,7 @@ Other data:
 |       | Alg. |Jitter|w(I[end])  | w(x[end]) |n°s|
 |-------|--|-------|----|--|---------|
 |nopv| `GLGM06(δ=1e-8, max_order=3)`|no|1.369| 7.34e-5| 10010000|
-|nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7| | | 9999990|
+|nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7| 28.6 | 1.5e-3| 9999990|
 |pv1| `ASB07(δ=1e-8, max_order=3)` |no| | | |
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7|| | |
 |pv2| `ASB07(δ=1e-8, max_order=3)` |no| | | |
