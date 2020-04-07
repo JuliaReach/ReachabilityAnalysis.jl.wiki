@@ -1,5 +1,47 @@
 See https://github.com/JuliaReach/Reachability.jl/wiki/Related-tools
 
+|Name|Techniques|References|Language|
+|---|---|-----|-----|
+|Ariadne|hybrid automata, interval verified integration, constraint solving|[BBC+ 08]|
+|Breach||[[D10](https://link.springer.com/chapter/10.1007/978-3-642-14295-6_17)]||
+|CHARON|composed agents and modes,  simulation|[AGH+00, ADE+01]||
+|[CheckMate](https://github.com/zhihan/checkmate)|hybrid automata, convex polyhedron-based flowpipe construction|[CK98, SRKC00]|Matlab|
+|C2E2|||
+|[CORA](https://tumcps.github.io/CORA/)||[A15](https://mediatum.ub.tum.de/doc/1280439/file.pdf), [AG16](https://mediatum.ub.tum.de/doc/1379696/file.pdf), [AGK18](https://mediatum.ub.tum.de/doc/1454477/319586.pdf)|Matlab|
+|[Coho](https://www.cs.ubc.ca/~chaoyan/papers/ms06.pdf)|||
+|CORA/SX|||Matlab/C++|
+|d/dt|hybrid automata, orthogonal polyhedron-based flowpipe construction|[ADM02, Dan00]||
+|dReach|hybrid automata, interval verified integration, constraint solving|[Gao12, GKC13]||
+|DynIbex||||
+|Ellipsoidal Toolbox| hybrid automaton with linear time-varying continuous dynamics, Ellipsoidal calculus|[KV06]||
+|[Flow*](https://flowstar.org/)|Taylor models|[web](https://flowstar.org/dowloads/), [docs](https://www.cs.colorado.edu/~xich8622/manual/manual-2.0.0.pdf)|C++|
+|Flowpipes.jl||https://github.com/fireofearth/2019s-verification|Julia|
+|HyDRA||||
+|Hylaa||||
+|Hylaa-Continuous||||
+|[HyST](https://github.com/verivital/hyst)|A Source Transformation and Translation Tool for Hybrid Automaton Models||
+|HySAT/iSAT|hybrid automata, interval verified integration, constraint solving|[FHT+07, FH07]||
+|Isabelle/HOL||||
+|HSolver|hybrid automata| conservative abstraction, constraint solving |[RS05]||
+|HYSDEL|discrete hybrid automata, simulation| [Bem04, Kva08]||
+|HyTech|hybrid automata, conservative abstraction, polyhedral computation|[HHWT95, HHWT97]||
+|[JuliaReach](http://github.com/juliareach)||Julia|
+|KeYmaera|hybrid programs, automated theorem proving| [PQ08, Pla10]||
+|Level set toolbox|hybrid automata, level set method| [MT00, MT05]||
+|MATISSE|constrained linear systems, bisimulation abstraction, zonotope computation| [GP05]||
+|NLTOOLBOX|continuous systems, discrete polynomial systems,hybridization, Bernstein polynomial technique|[ADG07, TD13]|[Web](http://www-verimag.imag.fr/~tdang/NLTOOLBOX/)|
+|PHAVer|hybrid automata, conservative abstraction, polyhedral computation| [Fre05a, Fre05b]||
+|[Simulate.jl](https://pbayer.github.io/Simulate.jl/dev/)||Julia|
+|SpaceEx| hybrid automata with linear dynamics,   support function-based flowpipe construction|[Le 09, FLD+11]|C++|
+|SymReach||||
+|STRONG||[[DRJ13](https://link.springer.com/chapter/10.1007/978-3-642-40196-1_13)]||
+|TIRA||https://arxiv.org/pdf/1902.05204.pdf|Matlab|
+|XSpeed||||
+
+# MORE
+
+- https://github.com/siconos/siconos
+- https://github.com/dreossi/sapo
 
 - https://arxiv.org/pdf/2001.10635.pdf
 
