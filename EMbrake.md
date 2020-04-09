@@ -109,7 +109,9 @@ reset_map(X) = Ar * X + br
 ```
 2.- ReachabilityAnalysis: branch master, commit 8978e8e0064b960c74c71dbe5c3c520
 
+```julia
 $ git checkout 8978e8e0064b960c74c71dbe5c3c520
+```
 
 * Algorithms/ASB07/reach.jl
 
