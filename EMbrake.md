@@ -122,3 +122,12 @@ $ git checkout 8978e8e0064b960c74c71dbe5c3c520
       Δt += δ
 ```
 
+
+OUT OF MEMORY:
+
+```julia
+δ = 1e-8
+@time sol_flow_7 = solve_hybrid(EMbrake, X₀, reset_map; Tsample=Tsample, max_jumps=6, ζ=1e-7, alg=ASB07(δ=δ));
+```
+
+(Note that max_jumps=6)
