@@ -103,18 +103,20 @@ reset_map(X) = Ar * X + br
 
 * Approximations/overapproximate.jl
 
+```julia
 < row = @view Ms[i, :] 
 > row = Ms[i, :]
-
+```
 2.- ReachabilityAnalysis: branch master, commit 8978e8e0064b960c74c71dbe5c3c520
 
 $ git checkout 8978e8e0064b960c74c71dbe5c3c520
 
 * Algorithms/ASB07/reach.jl
 
+```julia
   while k <= NSTEPS
       Rₖ = overapproximate(Φ * set(F[k-1]), Zonotope)
 >     Rₖ = reduce_order(Rₖ, max_order)
       Δt += δ
-
+```
 
