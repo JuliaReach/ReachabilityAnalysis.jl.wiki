@@ -53,3 +53,43 @@ using ReachabilityAnalysis
 using ReachabilityAnalysis: solve_hybrid
 using SparseArrays
 ```
+
+```julia
+# model's constants
+L = 1.e-3
+KP = 10000.
+KI = 1000.
+R = 0.5
+K = 0.02
+drot = 0.1
+i = 113.1167
+Tsample = 1.E-4
+p = 504. + (-3. .. +3.)
+
+# state variables: [I, x, xe, xc]
+A = IntervalMatrix([-p            0      KP/L   KI/L; 
+                    K/i/drot      0      0      0;
+                    0             0      0      0;
+                    0             0      0      0])
+
+EMbrake = @system(x' = Ax)
+
+# initial conditions
+I₀  = Singleton([0.0]) #+ Interval(0., 10.0)
+x₀  = Singleton([0.0]) #+ Interval(-0.001, 0.001)
+xe₀ = Singleton([0.0])
+xc₀ = Singleton([0.0])
+
+X₀ = I₀ × x₀ × xe₀ × xc₀;
+
+x0 = 0.05
+Ar = sparse([1, 2, 3, 4, 4], [1, 2, 2, 2, 4], [1., 1., -1., -Tsample, 1.], 4, 4)
+br = sparsevec([3, 4], [x0, Tsample*x0], 4)
+
+reset_map(X) = Ar * X + br
+```
+
+```julia
+δ = 3e-7
+@time sol_flow_7 = solve_hybrid(EMbrake, X₀, reset_map; Tsample=Tsample, max_jumps=1001, ζ=1e-7, alg=ASB07(δ=δ));
+```
