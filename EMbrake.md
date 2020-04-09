@@ -94,3 +94,27 @@ reset_map(X) = Ar * X + br
 δ = 3e-7
 @time sol_flow_7 = solve_hybrid(EMbrake, X₀, reset_map; Tsample=Tsample, max_jumps=1001, ζ=1e-7, alg=ASB07(δ=δ));
 ```
+
+
+## Introduce modifications to use reduce_order in ASB07 
+(Refs: <: remove; >: add)
+
+1.- LazySets: branch mforets/EMbrake
+
+* Approximations/overapproximate.jl
+
+< row = @view Ms[i, :] 
+> row = Ms[i, :]
+
+2.- ReachabilityAnalysis: branch master, commit 8978e8e0064b960c74c71dbe5c3c520
+
+$ git checkout 8978e8e0064b960c74c71dbe5c3c520
+
+* Algorithms/ASB07/reach.jl
+
+  while k <= NSTEPS
+      Rₖ = overapproximate(Φ * set(F[k-1]), Zonotope)
+>     Rₖ = reduce_order(Rₖ, max_order)
+      Δt += δ
+
+
