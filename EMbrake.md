@@ -101,7 +101,7 @@ reset_map(X) = Ar * X + br
 
 1.- LazySets: branch mforets/EMbrake
 
-* Approximations/overapproximate.jl
+* Approximations/overapproximate.jl -- function overapproximate
 
 ```julia
 < row = @view Ms[i, :] 
@@ -113,7 +113,7 @@ reset_map(X) = Ar * X + br
 $ git checkout 8978e8e0064b960c74c71dbe5c3c520
 ```
 
-* Algorithms/ASB07/reach.jl
+* Algorithms/ASB07/reach.jl -- function reach_homog_ASB07!
 
 ```julia
   while k <= NSTEPS
