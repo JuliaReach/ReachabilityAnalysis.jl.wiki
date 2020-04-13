@@ -50,3 +50,7 @@ Template intersection:
 |  | Zonotope | HalfSpace | Hyplerplane | Polyhedron |
 |---|----------|-----------|-------------|-----------|
 |Zonotope |   |         |            | |
+
+## References
+
+- http://www-ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2008b.pdf
