@@ -4,7 +4,7 @@ Disjointness check:
 
 |  | Interval | HalfSpace | Hyplerplane |
 |---|----------|-----------|-------------|
-|Interval | :muscle:, :racehorse:   | :muscle:, :racehorse:         |   :wrench:  requires [#2115](https://github.com/JuliaReach/LazySets.jl/issues/2115)      |
+|Interval | :muscle:, :racehorse:  [code](https://github.com/JuliaReach/ReachabilityAnalysis.jl/blob/master/src/Flowpipes/setops.jl#L422) | :muscle:, :racehorse:    [code](https://github.com/JuliaReach/ReachabilityAnalysis.jl/blob/master/src/Flowpipes/setops.jl#L427)     |   :wrench:  requires [#2115](https://github.com/JuliaReach/LazySets.jl/issues/2115)  [code](https://github.com/JuliaReach/ReachabilityAnalysis.jl/blob/master/src/Flowpipes/setops.jl#L440)     |
 
 Concrete intersection:
 
