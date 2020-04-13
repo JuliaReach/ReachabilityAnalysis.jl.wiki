@@ -1,3 +1,8 @@
+Reference:
+
+- :muscle: : the method is *robust*
+- :racehorse:  : the method is *efficient*
+
 ## INT
 
 Disjointness check:
