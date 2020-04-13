@@ -78,6 +78,8 @@
     - https://gist.github.com/tk3369/877c2c60f41f6b0941e76e977e916192
 - Interactive plotting
     - https://angusmoore.github.io/Matte.jl/stable/index.html#Examples-1
+- https://github.com/bcbi/ExtensibleUnions.jl
+- https://github.com/bcbi/GitCommand.jl
 
 ## Traits
 
