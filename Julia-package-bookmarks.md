@@ -81,5 +81,15 @@
 
 ## Traits
 
-- https://github.com/schlichtanders/Traits.jl
-- https://github.com/mauro3/SimpleTraits.jl
+- [Traits.jl](https://github.com/schlichtanders/Traits.jl)
+- [SimpleTraits.jl](https://github.com/mauro3/SimpleTraits.jl)
+- [BinaryTraits.jl](https://github.com/tk3369/BinaryTraits.jl), [on discourse](https://discourse.julialang.org/t/ann-binarytraits-jl-a-new-traits-package/37475)
+
+## Optimization
+
+- https://github.com/ds4dm/Tulip.jl
+- http://www.juliaopt.org/MathOptInterface.jl/dev/apimanual/#Standard-form-problem-1
+- https://github.com/oxfordcontrol/COSMO.jl
+- https://github.com/JuliaLinearOptimizers/Simplex.jl
+- https://github.com/SCIP-Interfaces/SCIP.jl
+- 
