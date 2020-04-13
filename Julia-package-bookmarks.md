@@ -95,3 +95,7 @@
 - https://github.com/JuliaLinearOptimizers/Simplex.jl
 - https://github.com/SCIP-Interfaces/SCIP.jl
 - https://github.com/IainNZ/RationalSimplex.jl
+
+---
+
+- https://shields.io/
