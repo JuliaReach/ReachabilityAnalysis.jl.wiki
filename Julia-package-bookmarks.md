@@ -99,3 +99,5 @@
 ---
 
 - https://shields.io/
+- https://github.com/danielfrg/pelican-ipynb
+- http://www.pelicanthemes.com/
