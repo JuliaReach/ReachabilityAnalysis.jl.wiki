@@ -101,3 +101,10 @@
 - https://shields.io/
 - https://github.com/danielfrg/pelican-ipynb
 - http://www.pelicanthemes.com/
+
+---
+
+## Parallelism
+
+- https://stackoverflow.com/questions/50802184/julia-macro-threads-and-parallel
+- https://julialang.org/blog/2019/07/multithreading/
