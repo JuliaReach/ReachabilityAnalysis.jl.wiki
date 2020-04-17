@@ -6,6 +6,7 @@
 - [Mera.jl](https://github.com/ManuelBehrendt/Mera.jl)
 - [Jusdl.jl](https://github.com/zekeriyasari/Jusdl.jl)
 - ModiaSim
+- [SimJulia](https://benlauwens.github.io/SimJulia.jl/)
 
 ## Documentation
 
