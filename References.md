@@ -1,3 +1,5 @@
+**The curated list of references can be found in https://juliareach.github.io/ReachabilityAnalysis.jl/dev/references/**
+
 ## Theses
 
 - [Althoff, Matthias. Reachability analysis and its application to the safety assessment of autonomous cars. Diss. Technische Universität München, 2010.](https://mediatum.ub.tum.de/doc/963752/642175.pdf)
