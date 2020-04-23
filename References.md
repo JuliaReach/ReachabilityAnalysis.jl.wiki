@@ -122,3 +122,11 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 - https://ieeexplore.ieee.org/abstract/document/9029572
 - https://ieeexplore.ieee.org/abstract/document/9028932
 - https://arxiv.org/pdf/2003.07798.pdf
+
+---
+
+## 2020
+
+- nonlinear guard sets https://dl.acm.org/doi/abs/10.1145/3365365.3382194
+- https://dl.acm.org/doi/abs/10.1145/3365365.3382202
+- https://dl.acm.org/doi/abs/10.1145/3365365.3382200
