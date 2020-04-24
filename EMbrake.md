@@ -14,9 +14,9 @@
 |nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7| 7.23 s| 4.27GB|
 |pv1| `ASB07(δ=1e-8, max_order=3)` |no  | 152.25 s| 46.14GB|
 || `ASB07(δ=1e-8, max_order=3)` |  ζ=1e-7| 153.66 s| 46.24GB|
-|pv2, χ=5.0| `ASB07(δ=1e-8, max_order=3)` |no  | 151.84 s| 46.14GB|
+|pv2, χ=5.0%| `ASB07(δ=1e-8, max_order=3)` |no  | 151.84 s| 46.14GB|
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 | 153.30 s| 46.24GB|
-|pv2, χ=0.5| `ASB07(δ=1e-8, max_order=3)` |no  | 140.54 s| 46.14GB|
+|pv2, χ=0.5%| `ASB07(δ=1e-8, max_order=3)` |no  | 140.54 s| 46.14GB|
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 | 143.26 s| 46.24GB|
 
 - In all cases, `Tsample = 1e-4` and `max_jumps = 1_000`
@@ -35,9 +35,9 @@ Other data:
 |nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7| 28.6 | 1.5e-3| 9999990|
 |pv1| `ASB07(δ=1e-8, max_order=3)` |no| 137.24| 7.31e-3| 10010000|
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7| 165.10| 8.79e-3| 9999990|
-|pv2, χ=5.0| `ASB07(δ=1e-8, max_order=3)` |no| 30948.66| 1.402| 10010000|
+|pv2, χ=5.0%| `ASB07(δ=1e-8, max_order=3)` |no| 30948.66| 1.402| 10010000|
 || `ASB07(δ=1e-8, max_order=3)` |ζ=1e-7 | 31131.96| 1.411| 9999990|
-|pv2, χ=0.5| `ASB07(δ=1e-8, max_order=3)` |no| 921.62| 4.85e-2| 10010000|
+|pv2, χ=0.5%| `ASB07(δ=1e-8, max_order=3)` |no| 921.62| 4.85e-2| 10010000|
 || `ASB07(δ=1e-8, max_order=3)` |ζ=1e-7 | 952.91| 5.02e-2| 9999990|
 
 Experiments were performed on a computer with 3.2G Hz Intel Core i7-8700 processor and 16 GiB RAM running 64-Bit Windows 10 Pro Version 1909.
