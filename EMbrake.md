@@ -142,3 +142,5 @@ OUT OF MEMORY:
 
 - Use the same discretization method.
 - Run with shifted flowpipes again (when ready).
+- Consider different overapproximation strategies for the convexification operation.
+.
