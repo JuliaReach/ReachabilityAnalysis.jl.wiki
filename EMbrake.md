@@ -22,7 +22,7 @@
 - In all cases, `Tsample = 1e-4` and `max_jumps = 1_000`
 - Final width: defined as the width of the final set projected to variable `I` (current).
 - p.v. 1: parameter variation changing 1 constant, Flow* setting
-- p.v. 2: parameter variation changing all constants associated to physical variables by +-5% w.r.t. their nominal values
+- p.v. 2: parameter variation changing all constants associated to physical variables by +-χ% w.r.t. their nominal values
 - `G` means `GLGM06`
 - `A` means `ASB07`
 - n°s: number of sets
