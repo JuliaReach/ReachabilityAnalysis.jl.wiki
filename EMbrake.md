@@ -137,3 +137,8 @@ OUT OF MEMORY:
 ```
 
 (Note that max_jumps=6)
+
+## TO-DO
+
+- Use the same discretization method.
+- Run with shifted flowpipes again (when ready).
