@@ -16,8 +16,8 @@
 || `ASB07(δ=1e-8, max_order=3)` |  ζ=1e-7| 153.66 s| 46.24GB|
 |pv2, χ=5.0| `ASB07(δ=1e-8, max_order=3)` |no  | 151.84 s| 46.14GB|
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 | 153.30 s| 46.24GB|
-|pv2, χ=0.5| `ASB07(δ=1e-8, max_order=3)` |no  | 143.26 s| 46.24GB|
-|| `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 | ???? s| ????GB|
+|pv2, χ=0.5| `ASB07(δ=1e-8, max_order=3)` |no  | 140.54 s| 46.14GB|
+|| `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 | 143.26 s| 46.24GB|
 
 - In all cases, `Tsample = 1e-4` and `max_jumps = 1_000`
 - Final width: defined as the width of the final set projected to variable `I` (current).
