@@ -10,14 +10,14 @@
 
 |       | Alg. |Jitter|Run(s) |   Alloc  | 
 |-------|--|-----------|--|---------|
-|nopv| `GLGM06(δ=1e-8, max_order=3)`|no| 4.7| 4.9GB |
-|nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7|4.64 s| 4.99GB|
-|pv1| `ASB07(δ=1e-8, max_order=3)` |no  |NA||
-|| `ASB07(δ=1e-8, max_order=3)` |  ζ=1e-7|NA||
-|pv2| `ASB07(δ=1e-8, max_order=3)` |no  |NA||
-|| `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 |NA||
+|nopv| `GLGM06(δ=1e-8, max_order=3)`|no| 7.21| 4.16GB |
+|nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7| 7.23 s| 4.27GB|
+|pv1| `ASB07(δ=1e-8, max_order=3)` |no  | 152.25 s| 46.14GB|
+|| `ASB07(δ=1e-8, max_order=3)` |  ζ=1e-7| 153.66 s| 46.24GB|
+|pv2| `ASB07(δ=1e-8, max_order=3)` |no  | 151.84 s| 46.14GB|
+|| `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 | 153.30 s| 46.24GB|
 
-- In all cases, `Tsample = 1e-4`
+- In all cases, `Tsample = 1e-4` and `max_jumps = 1_000`
 - Final width: defined as the width of the final set projected to variable `I` (current).
 - p.v. 1: parameter variation changing 1 constant, Flow* setting
 - p.v. 2: parameter variation changing all constants associated to physical variables by +-5% w.r.t. their nominal values
@@ -35,6 +35,8 @@ Other data:
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7|| | |
 |pv2| `ASB07(δ=1e-8, max_order=3)` |no| | | |
 || `ASB07(δ=1e-8, max_order=3)` |ζ=1e-7 || | |
+
+Experiments were performed on a computer with 3.2G Hz Intel Core i7-8700 processor and 16 GiB RAM running 64-Bit Windows 10 Pro Version 1909.
 
 ### Property verification
 
