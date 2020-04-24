@@ -33,8 +33,10 @@ Other data:
 |nopv| `GLGM06(δ=1e-8, max_order=3)`|ζ=1e-7| 28.6 | 1.5e-3| 9999990|
 |pv1| `ASB07(δ=1e-8, max_order=3)` |no| 137.24| 7.31e-3| 10010000|
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7| 165.10| 8.79e-3| 9999990|
-|pv2| `ASB07(δ=1e-8, max_order=3)` |no| 30948.66| 1.402| 10010000|
+|pv2, χ=5.0| `ASB07(δ=1e-8, max_order=3)` |no| 30948.66| 1.402| 10010000|
 || `ASB07(δ=1e-8, max_order=3)` |ζ=1e-7 | 31131.96| 1.411| 9999990|
+|pv2, χ=0.1| `ASB07(δ=1e-8, max_order=3)` |no| 921.62| 4.85e-2| 10010000|
+|| `ASB07(δ=1e-8, max_order=3)` |ζ=1e-7 | ????| ????| ????|
 
 Experiments were performed on a computer with 3.2G Hz Intel Core i7-8700 processor and 16 GiB RAM running 64-Bit Windows 10 Pro Version 1909.
 
