@@ -19,7 +19,7 @@
 |pv2, χ=0.5%| `ASB07(δ=1e-8, max_order=3)` |no  | 140.54 s| 46.14GB|
 || `ASB07(δ=1e-8, max_order=3)` | ζ=1e-7 | 143.26 s| 46.24GB|
 
-- In all cases, `Tsample = 1e-4` and `max_jumps = 1_000` with no jitter and `max_jumps = 1_001` with jitter.
+- In all cases, `Tsample = 1e-4` and `max_jumps = 1_000 (1_001)` without (with) jitter.
 - Final width: defined as the width of the final set projected to variable `I` (current).
 - p.v. 1: parameter variation changing 1 constant, Flow* setting
 - p.v. 2: parameter variation changing all constants associated to physical variables by +-χ% w.r.t. their nominal values
