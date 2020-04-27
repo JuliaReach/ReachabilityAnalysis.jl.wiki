@@ -109,3 +109,9 @@
 
 - https://stackoverflow.com/questions/50802184/julia-macro-threads-and-parallel
 - https://julialang.org/blog/2019/07/multithreading/
+
+---
+
+## SAT solvers
+
+- https://github.com/newptcai/BEE.jl
