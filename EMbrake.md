@@ -143,3 +143,10 @@ OUT OF MEMORY:
 - Use the same discretization method.
 - Run with shifted flowpipes again, see `mforets/shifted_flowpipe`.
 - Consider different overapproximation strategies for the convexification operation.
+
+----
+
+
+function LazySets.diameter(R::ReachabilityAnalysis.AbstractLazyReachSet; vars::Int)
+    overapproximate(project(R, vars=vars), Interval) |> set |> diameter
+end
