@@ -141,6 +141,5 @@ OUT OF MEMORY:
 ## TO-DO
 
 - Use the same discretization method.
-- Run with shifted flowpipes again (when ready).
+- Run with shifted flowpipes again, see `mforets/shifted_flowpipe`.
 - Consider different overapproximation strategies for the convexification operation.
-.
