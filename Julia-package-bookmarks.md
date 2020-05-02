@@ -1,3 +1,34 @@
+## Algebra
+
+- [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
+- [Padded matrices](https://github.com/chriselrod/PaddedMatrices.jl)
+- [Block arrays](https://github.com/JuliaArrays/BlockArrays.jl)
+- [RecursiveArrayTools](https://github.com/JuliaDiffEq/RecursiveArrayTools.jl)
+- [Gaius](https://github.com/MasonProtter/Gaius.jl)
+- [ElasticArrays](https://github.com/JuliaArrays/ElasticArrays.jl)
+
+## Calculus
+
+- https://github.com/JuliaDiff/ForwardDiff.jl
+- https://github.com/JuliaDiff/FiniteDiff.jl
+- https://github.com/JuliaMath/Calculus.jl
+
+#### More on differentiation
+
+- https://discourse.julialang.org/t/am-i-using-diffresults-jl-correctly/35894
+- https://discourse.julialang.org/t/a-way-to-obtain-the-value-and-derivatives-with-forwarddiff/22862
+- http://www.juliadiff.org/DiffResults.jl/latest/
+
+## Code introspection & Profiling
+
+- [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) (view Julia syntax trees as a graph)
+- [Flatten.jl](https://github.com/rafaqz/Flatten.jl) (type queries)
+- [ProfileVega.jl](https://github.com/davidanthoff/ProfileVega.jl)
+- [TimerOutputs.jl](https://github.com/KristofferC/TimerOutputs.jl)
+- [Traceur.jl](https://github.com/JunoLab/Traceur.jl)
+- [OwnTime.jl](https://github.com/DevJac/OwnTime.jl)
+- [Timeout.jl](https://github.com/ararslan/Timeout.jl)
+
 ## Differential equations & numerical simulations
 
 - DynamicalSystems.jl
@@ -17,36 +48,13 @@
 - [Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/)
 - [Literate.jl](https://github.com/fredrikekre/Literate.jl)
 
-## Calculus
+## Domain-specific language tools (DSL)
 
-- https://github.com/JuliaDiff/ForwardDiff.jl
-- https://github.com/JuliaDiff/FiniteDiff.jl
-- https://github.com/JuliaMath/Calculus.jl
-
-### More on differentiation
-
-- https://discourse.julialang.org/t/am-i-using-diffresults-jl-correctly/35894
-- https://discourse.julialang.org/t/a-way-to-obtain-the-value-and-derivatives-with-forwarddiff/22862
-- http://www.juliadiff.org/DiffResults.jl/latest/
-
-## Algebra
-
-- [Intel MKL linear algebra library](https://github.com/JuliaComputing/MKL.jl)
-- [Padded matrices](https://github.com/chriselrod/PaddedMatrices.jl)
-- [Block arrays](https://github.com/JuliaArrays/BlockArrays.jl)
-- [RecursiveArrayTools](https://github.com/JuliaDiffEq/RecursiveArrayTools.jl)
-- [Gaius](https://github.com/MasonProtter/Gaius.jl)
-- [ElasticArrays](https://github.com/JuliaArrays/ElasticArrays.jl)
-
-## Code introspection & Profiling
-
-- [Treeview.jl](https://github.com/JuliaTeX/TreeView.jl) (view Julia syntax trees as a graph)
-- [Flatten.jl](https://github.com/rafaqz/Flatten.jl) (type queries)
-- [ProfileVega.jl](https://github.com/davidanthoff/ProfileVega.jl)
-- [TimerOutputs.jl](https://github.com/KristofferC/TimerOutputs.jl)
-- [Traceur.jl](https://github.com/JunoLab/Traceur.jl)
-- [OwnTime.jl](https://github.com/DevJac/OwnTime.jl)
-- https://github.com/ararslan/Timeout.jl
+- [ModelingToolkit](https://github.com/JuliaDiffEq/ModelingToolkit.jl)
+- [Sims.jl](https://github.com/tshort/Sims.jl)
+- [Modia.jl](https://github.com/ModiaSim/Modia.jl)
+- [Symbolics.jl](https://github.com/MasonProtter/Symbolics.jl)
+- [ModelKit.jl](https://github.com/saschatimme/ModelKit.jl/)
 
 ## Macros
 
@@ -54,13 +62,7 @@
 - [MacroTools](https://github.com/MikeInnes/MacroTools.jl)
 - [Espresso](https://github.com/dfdx/Espresso.jl)
 
-## DSL
 
-- [ModelingToolkit](https://github.com/JuliaDiffEq/ModelingToolkit.jl)
-- [Sims.jl](https://github.com/tshort/Sims.jl)
-- [Modia.jl](https://github.com/ModiaSim/Modia.jl)
-- [Symbolics.jl](https://github.com/MasonProtter/Symbolics.jl)
-- [ModelKit.jl](https://github.com/saschatimme/ModelKit.jl/)
 
 ## API
 
