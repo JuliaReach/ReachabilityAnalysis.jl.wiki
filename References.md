@@ -129,6 +129,8 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 
 ## 2020
 
-- nonlinear guard sets https://dl.acm.org/doi/abs/10.1145/3365365.3382194
+- Kochdumper, Niklas, and Matthias Althoff. [Reachability analysis for hybrid systems with nonlinear guard sets.](https://dl.acm.org/doi/abs/10.1145/3365365.3382194). Proceedings of the 23rd International Conference on Hybrid Systems: Computation and Control. 2020.
+
 - https://dl.acm.org/doi/abs/10.1145/3365365.3382202
 - https://dl.acm.org/doi/abs/10.1145/3365365.3382200
+
