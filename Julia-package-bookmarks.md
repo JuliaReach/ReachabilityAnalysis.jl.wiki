@@ -38,6 +38,7 @@
 - [Jusdl.jl](https://github.com/zekeriyasari/Jusdl.jl)
 - ModiaSim
 - [SimJulia](https://benlauwens.github.io/SimJulia.jl/)
+- [NetworkDynamics.jl](https://github.com/FHell/NetworkDynamics.jl)
 
 ## Documentation
 
