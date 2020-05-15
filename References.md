@@ -1,19 +1,5 @@
 **The curated list of references can be found in https://juliareach.github.io/ReachabilityAnalysis.jl/dev/references/**
 
-## Theses
-
-- [Althoff, Matthias. Reachability analysis and its application to the safety assessment of autonomous cars. Diss. Technische Universität München, 2010.](https://mediatum.ub.tum.de/doc/963752/642175.pdf)
-
-- [Fundamental techniques for the scalable analysis of systems
-Schilling, Christian
-](https://freidok.uni-freiburg.de/data/16396)
-
-- [Formal Verification of Cyber-Physical Systems in the Industrial Model-Based Design Process
-Nikolaos Kekatos ](https://tel.archives-ouvertes.fr/tel-02091471)
-
-- [Reachability Analysis of Hybrid Systems with Linear Continuous Dynamics
-Colas Le Guernic](https://tel.archives-ouvertes.fr/tel-00422569v2)
-
 
 ## Support functions
 
