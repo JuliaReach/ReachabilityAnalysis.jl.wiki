@@ -125,3 +125,7 @@ inequalities
 - https://dl.acm.org/doi/abs/10.1145/3365365.3382202
 - https://dl.acm.org/doi/abs/10.1145/3365365.3382200
 
+- Over- and Under-Approximations of Reachable Sets with Series Representations of Evolution Functions
+- Safe Over- and Under-Approximation of Reachable Sets for Autonomous Dynamical Systems: 16th International Conference, FORMATS 2018, Beijing, China, September 4–6, 2018, Proceedings
+
+
