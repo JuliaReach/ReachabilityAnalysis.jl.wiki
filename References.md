@@ -69,6 +69,11 @@ Tags: underapproximate, underapproximating, polynomial, semidefinite programming
 ## Differential inclusions
 
 - https://arxiv.org/abs/2001.11330
+- https://link.springer.com/article/10.1007/s00498-020-00254-y
+- Bounds on the reachable sets of nonlinear control systems✩
+- Exploiting nonlinear invariants and path constraints to
+achieve tighter reachable set enclosures using differential
+inequalities
 
 ## Hybrid
 
