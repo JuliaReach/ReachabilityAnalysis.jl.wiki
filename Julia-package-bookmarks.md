@@ -39,6 +39,7 @@
 - ModiaSim
 - [SimJulia](https://benlauwens.github.io/SimJulia.jl/)
 - [NetworkDynamics.jl](https://github.com/FHell/NetworkDynamics.jl)
+- https://github.com/PSORLab/DynamicBoundspODEsIneq.jl
 
 ## Documentation
 
@@ -48,6 +49,7 @@
 - [latex_symbols.jl](https://github.com/JuliaLang/julia/blob/master/stdlib/REPL/src/latex_symbols.jl)
 - [Unicode input](https://docs.julialang.org/en/v1/manual/unicode-input/)
 - [Literate.jl](https://github.com/fredrikekre/Literate.jl)
+- https://github.com/JunoLab/Weave.jl
 
 ## Domain-specific language tools (DSL)
 
