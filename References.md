@@ -1,4 +1,4 @@
-**The curated list of references can be found in https://juliareach.github.io/ReachabilityAnalysis.jl/dev/references/**
+### **The curated list of references can be found in https://juliareach.github.io/ReachabilityAnalysis.jl/dev/references/**
 
 
 ## Support functions
