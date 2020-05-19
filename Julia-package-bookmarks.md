@@ -129,4 +129,8 @@
 ## Repeatability
 
 - https://github.com/bcbi/SimpleContainerGenerator.jl
-- 
+
+
+### Blogs, discussions, ...
+
+- [High order functions](https://discourse.julialang.org/t/to-factor-or-not-to-factor-functions-with-small-differences-within-loops/39532/4)
