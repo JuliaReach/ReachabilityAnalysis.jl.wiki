@@ -129,3 +129,4 @@ inequalities
 - Safe Over- and Under-Approximation of Reachable Sets for Autonomous Dynamical Systems: 16th International Conference, FORMATS 2018, Beijing, China, September 4–6, 2018, Proceedings
 
 
+- [Reachability as a Unifying Framework for Computing Helicopter Safe Operating Conditions and Autonomous Emergency Landing](https://arxiv.org/abs/2005.07875)
