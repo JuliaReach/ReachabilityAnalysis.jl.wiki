@@ -48,3 +48,8 @@ Is some tool missing? Feel free to open an issue!
 - https://github.com/fireofearth/Flowpipes.jl
 
 - https://github.com/cosynus-lix/RINO
+
+## HyST Studio
+
+- [HyStudio web app](https://cps-vo.org/group/hyst), [github repo](https://github.com/webgme/HySTudio)
+- [HyST paper](https://dl.acm.org/doi/abs/10.1145/2728606.2728630)
