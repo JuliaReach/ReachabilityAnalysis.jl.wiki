@@ -34,6 +34,7 @@
 - DynamicalSystems.jl
 - [DifferentialEquations.jl webpage](https://juliadiffeq.org/)
 - [DifferentialEquations.jl documentation](https://docs.juliadiffeq.org/dev/index.html)
+   - https://github.com/SciML/OrdinaryDiffEq.jl
 - [Mera.jl](https://github.com/ManuelBehrendt/Mera.jl)
 - [Jusdl.jl](https://github.com/zekeriyasari/Jusdl.jl)
 - ModiaSim
