@@ -6,6 +6,7 @@
 - [RecursiveArrayTools](https://github.com/JuliaDiffEq/RecursiveArrayTools.jl)
 - [Gaius](https://github.com/MasonProtter/Gaius.jl)
 - [ElasticArrays](https://github.com/JuliaArrays/ElasticArrays.jl)
+- [IdentityMatrix.jl](https://github.com/jlapeyre/IdentityMatrix.jl)
 
 ## Calculus
 
