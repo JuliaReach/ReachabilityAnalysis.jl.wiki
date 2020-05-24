@@ -22,4 +22,12 @@ This page collects links (mainly from [Reachability.jl](https://github.com/Julia
 ### Underapproximations
 
 - https://arxiv.org/pdf/2002.04086.pdf
+
+----
+
+## Parallel hybrid solve
+
+Refs:
+
+- https://ieeexplore.ieee.org/document/7797741
     
