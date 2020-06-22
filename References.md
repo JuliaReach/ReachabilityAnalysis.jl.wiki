@@ -130,3 +130,8 @@ inequalities
 
 
 - [Reachability as a Unifying Framework for Computing Helicopter Safe Operating Conditions and Autonomous Emergency Landing](https://arxiv.org/abs/2005.07875)
+---
+
+### Theses
+
+- [EFFICIENT POLYHEDRAL STATE SET REPRESENTATIONS FOR HYBRID SYSTEMS REACHABILITY ANALYSIS.](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/tse_master.pdf). P. Tse.
