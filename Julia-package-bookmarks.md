@@ -7,6 +7,7 @@
 - [Gaius](https://github.com/MasonProtter/Gaius.jl)
 - [ElasticArrays](https://github.com/JuliaArrays/ElasticArrays.jl)
 - [IdentityMatrix.jl](https://github.com/jlapeyre/IdentityMatrix.jl)
+- [Tullio.jl](https://github.com/mcabbott/Tullio.jl). Example [here](https://discourse.julialang.org/t/accelerate-non-linear-function-evaluation/42105/16).
 
 ## Calculus
 
