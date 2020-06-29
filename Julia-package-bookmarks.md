@@ -108,6 +108,11 @@
 - https://github.com/SciML/GalacticOptim.jl
 - [CMAEvolutionStrategy](https://github.com/jbrea/CMAEvolutionStrategy.jl/tree/f421335dad3c9133b4e0c1796d33508cef08834e), [discourse announcement](https://discourse.julialang.org/t/ann-cmaevolutionstrategy-jl/39411/5).
 
+### PDEs
+
+- ....
+- https://github.com/PetrKryslUCSD/Elfel.jl
+
 ---
 
 - https://shields.io/
