@@ -15,6 +15,9 @@
 - [x] Laub-Loomis (mforets)
     - [x] Submit PR
 
+- [ ] Lotka-Volterra with tangential crossing (mforets)
+    - [ ] Submit PR
+
 - [ ] ISS (dfcaporale)
     - [ ] Send PR
     - [ ] Review
@@ -28,10 +31,6 @@
 
 - [ ] SEIR model (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
-
-
-- [ ] Lotka-Volterra with tangential crossing (mforets)
-    - [ ] Submit PR
 
 - [ ] Production-Destruction
     - [ ] Submit PR
