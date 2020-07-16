@@ -26,7 +26,7 @@
 - [ ] Lorenz
     - https://github.com/JuliaReach/ReachabilityBenchmarks/tree/master/models/Lorenz
 
-- [ ] SEIR model
+- [ ] SEIR model (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
 
 
