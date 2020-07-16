@@ -22,22 +22,24 @@
     - [ ] Send PR
     - [ ] Review
 
-- [ ] Lotka-Volterra continuous with parameter variation, see also:
+- [ ] Lotka-Volterra continuous with parameter variation, see also: (SebastianGuadalupe)
     - [ ] sin variacion de parametros: https://github.com/mforets/escritoire/blob/master/reachability/LotkaVolterra_WEAVE/LotkaVolterra.ipynb
     - [ ] con variacion de parametros: https://github.com/mforets/escritoire/blob/master/2020/Week15/ExampleNL.ipynb
 
-- [ ] Lorenz
+- [ ] Lorenz (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityBenchmarks/tree/master/models/Lorenz
 
 - [ ] SEIR model (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
 
-- [ ] Production-Destruction
-    - [ ] Submit PR
-
-- [ ] Lotka-Volterra with split initial conditions
-    - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/107
-
 - [ ] Quadrotor (SebastianGuadalupe)
     - [ ] Send PR
     - [ ] Review
+
+- [ ] Production-Destruction (dfcaporale)
+    - [ ] Submit PR
+
+- [ ] Lotka-Volterra with split initial conditions (mforets)
+    - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/107
+
+
