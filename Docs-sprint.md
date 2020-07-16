@@ -5,7 +5,7 @@
     - [ ] Review
 
 - [ ] Platoon
-    - [x] Send PR
+    - [ ] Send PR
     - [ ] Review
 
 - [ ] ISS
@@ -26,10 +26,10 @@
 - [ ] SEIR model
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
 
-- [ ] Laub-Loomis (Marcelo)
+- [ ] Laub-Loomis (mforets)
     - [ ] Submit PR
 
-- [ ] Lotka-Volterra with tangential crossing (Marcelo)
+- [ ] Lotka-Volterra with tangential crossing (mforets)
     - [ ] Submit PR
 
 - [ ] Production-Destruction
