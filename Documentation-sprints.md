@@ -15,6 +15,9 @@
 - [x] Laub-Loomis (mforets)
     - [x] Submit PR
 
+- [x] SEIR model (SebastianGuadalupe)
+    - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
+
 - [ ] Lotka-Volterra with tangential crossing (mforets)
     - [ ] Submit PR
 
@@ -28,9 +31,6 @@
 
 - [ ] Lorenz (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityBenchmarks/tree/master/models/Lorenz
-
-- [x] SEIR model (SebastianGuadalupe)
-    - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
 
 - [ ] Quadrotor (SebastianGuadalupe)
     - [ ] Send PR
