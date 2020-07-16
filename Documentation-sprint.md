@@ -5,7 +5,7 @@
     - [ ] Review
 
 - [ ] Platoon (SebastianGuadalupe)
-    - [ ] Send PR
+    - [x] Send PR
     - [ ] Review
 
 - [ ] ISS (dfcaporale)
