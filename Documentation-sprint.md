@@ -16,6 +16,9 @@
     - [ ] Send PR
     - [ ] Review
 
+- [ ] Laub-Loomis (mforets)
+    - [ ] Submit PR
+
 - [ ] Lotka-Volterra  continuous, with parameter variation, see also:
     - [ ] sin variacion de parametros: https://github.com/mforets/escritoire/blob/master/reachability/LotkaVolterra_WEAVE/LotkaVolterra.ipynb
     - [ ] con variacion de parametros: https://github.com/mforets/escritoire/blob/master/2020/Week15/ExampleNL.ipynb
@@ -26,8 +29,6 @@
 - [ ] SEIR model
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
 
-- [ ] Laub-Loomis (mforets)
-    - [ ] Submit PR
 
 - [ ] Lotka-Volterra with tangential crossing (mforets)
     - [ ] Submit PR
