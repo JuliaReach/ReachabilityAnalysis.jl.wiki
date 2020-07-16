@@ -4,7 +4,7 @@
     - [x] Send PR
     - [ ] Review
 
-- [ ] Platoon
+- [ ] Platoon (SebastianGuadalupe)
     - [ ] Send PR
     - [ ] Review
 
