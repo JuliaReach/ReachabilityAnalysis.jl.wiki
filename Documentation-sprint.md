@@ -16,7 +16,7 @@
     - [ ] Send PR
     - [ ] Review
 
-- [ ] Lotka-Volterra  continuous, with paraameter variation, see also:
+- [ ] Lotka-Volterra  continuous, with parameter variation, see also:
     - [ ] sin variacion de parametros: https://github.com/mforets/escritoire/blob/master/reachability/LotkaVolterra_WEAVE/LotkaVolterra.ipynb
     - [ ] con variacion de parametros: https://github.com/mforets/escritoire/blob/master/2020/Week15/ExampleNL.ipynb
 
