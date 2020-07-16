@@ -1,12 +1,12 @@
 ## Week 29
 
-- [ ] Spacecraft
+- [x] Spacecraft
     - [x] Send PR
-    - [ ] Review
+    - [x] Review
 
-- [ ] Platoon (SebastianGuadalupe)
+- [x] Platoon (SebastianGuadalupe)
     - [x] Send PR
-    - [ ] Review
+    - [x] Review
 
 - [ ] ISS (dfcaporale)
     - [ ] Send PR
