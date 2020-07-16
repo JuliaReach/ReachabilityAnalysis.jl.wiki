@@ -29,7 +29,7 @@
 - [ ] Lorenz (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityBenchmarks/tree/master/models/Lorenz
 
-- [ ] SEIR model (SebastianGuadalupe)
+- [x] SEIR model (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
 
 - [ ] Quadrotor (SebastianGuadalupe)
