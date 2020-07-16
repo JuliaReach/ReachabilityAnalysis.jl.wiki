@@ -8,16 +8,16 @@
     - [x] Send PR
     - [x] Review
 
-- [ ] ISS (dfcaporale)
-    - [ ] Send PR
-    - [ ] Review
-
-- [ ] Building (SebastianGuadalupe)
-    - [ ] Send PR
-    - [ ] Review
+- [x] Building (SebastianGuadalupe)
+    - [x] Send PR
+    - [x] Review
 
 - [ ] Laub-Loomis (mforets)
     - [ ] Submit PR
+
+- [ ] ISS (dfcaporale)
+    - [ ] Send PR
+    - [ ] Review
 
 - [ ] Lotka-Volterra  continuous, with parameter variation, see also:
     - [ ] sin variacion de parametros: https://github.com/mforets/escritoire/blob/master/reachability/LotkaVolterra_WEAVE/LotkaVolterra.ipynb
