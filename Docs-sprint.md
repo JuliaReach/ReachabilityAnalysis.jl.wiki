@@ -1,29 +1,39 @@
 ## Week 29
 
+- [ ] Spacecraft
+    - [x] Send PR
+    - [ ] Review
 
--> Spacecraft, almost done
+- [ ] Platoon
+    - [x] Send PR
+    - [ ] Review
 
--> Platoon, ready for review (?)
+- [ ] ISS
+    - [ ] Send PR
+    - [ ] Review
 
--> ISS, ready for review (?)
+- [ ] Building
+    - [ ] Send PR
+    - [ ] Review
 
--> Building, ready for review (?)
+- [ ] Lotka-Volterra  continuous, with paraameter variation, see also:
+    - [ ] sin variacion de parametros: https://github.com/mforets/escritoire/blob/master/reachability/LotkaVolterra_WEAVE/LotkaVolterra.ipynb
+    - [ ] con variacion de parametros: https://github.com/mforets/escritoire/blob/master/2020/Week15/ExampleNL.ipynb
 
--> Lotka-Volterra continuo con variacion de parametros (Seba)
-     - sin variacion de parametros: https://github.com/mforets/escritoire/blob/master/reachability/LotkaVolterra_WEAVE/LotkaVolterra.ipynb
-     - con variacion de parametros: https://github.com/mforets/escritoire/blob/master/2020/Week15/ExampleNL.ipynb
-
--> Lorenz (Seba)
+- [ ] Lorenz
     - https://github.com/JuliaReach/ReachabilityBenchmarks/tree/master/models/Lorenz
 
--> SEIR model , https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
+- [ ] SEIR model
+    - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/195
 
--> Laub-Loomis (ARCH NLN)
+- [ ] Laub-Loomis (Marcelo)
+    - [ ] Submit PR
 
--> Lotka-Volterra with tangential crossing (ARCH NLN)
+- [ ] Lotka-Volterra with tangential crossing (Marcelo)
+    - [ ] Submit PR
 
--> Production-Destruction
+- [ ] Production-Destruction
+    - [ ] Submit PR
 
--> Spacecraft lineal
-
--> Lotka-Volterra con split initial conditions, https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/107
+- [ ] Lotka-Volterra with split initial conditions
+    - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/107
