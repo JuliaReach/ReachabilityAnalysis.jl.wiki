@@ -1,6 +1,6 @@
 ## Week 29 (2020)
 
-- [x] Spacecraft
+- [x] Spacecraft (SebastianGuadalupe)
     - [x] Send PR
     - [x] Review
 
@@ -9,6 +9,10 @@
     - [x] Review
 
 - [x] Building (SebastianGuadalupe)
+    - [x] Send PR
+    - [x] Review
+
+- [x] Quadrotor (SebastianGuadalupe)
     - [x] Send PR
     - [x] Review
 
@@ -32,11 +36,7 @@
 - [ ] Lorenz (SebastianGuadalupe)
     - https://github.com/JuliaReach/ReachabilityBenchmarks/tree/master/models/Lorenz
 
-- [ ] Quadrotor (SebastianGuadalupe)
-    - [ ] Send PR
-    - [ ] Review
-
-- [ ] Production-Destruction (dfcaporale)
+- [ ] Production-Destruction (mforets)
     - [ ] Submit PR
 
 - [ ] Lotka-Volterra with split initial conditions (mforets)
