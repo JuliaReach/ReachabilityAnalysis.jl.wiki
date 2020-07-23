@@ -3,6 +3,8 @@
 - [ ] Lotka-Volterra with tangential crossing
 
 - [ ] Production-Destruction
+    - https://github.com/mforets/escritoire/blob/master/2020/Week22/ARCH_COMP_2020_NLN/ProductionDestruction_ARCH-COMP2020_final.ipynb
+    - https://github.com/JuliaReach/ARCH2020_NLN_RE/tree/master/models/ProdDestruct
 
 - [ ] Lotka-Volterra with split initial conditions
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/107
