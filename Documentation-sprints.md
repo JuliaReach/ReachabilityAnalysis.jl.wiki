@@ -11,6 +11,10 @@
 
 - [ ] Parametric reachability
 
+- [ ] Clustering
+
+- [ ] Set representations / reach-sets / flowpipes
+
 ## Week 29 (2020)
 
 - [x] Spacecraft (SebastianGuadalupe)
