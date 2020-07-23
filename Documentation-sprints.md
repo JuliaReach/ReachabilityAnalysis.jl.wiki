@@ -1,10 +1,8 @@
 ## Week 30 (2020)
 
 - [ ] Lotka-Volterra with tangential crossing
-    - [ ] Submit PR
 
 - [ ] Production-Destruction
-    - [ ] Submit PR
 
 - [ ] Lotka-Volterra with split initial conditions
     - https://github.com/JuliaReach/ReachabilityAnalysis.jl/issues/107
