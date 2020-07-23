@@ -15,6 +15,8 @@
 
 - [ ] Set representations / reach-sets / flowpipes
 
+- [ ] Hybrid systems notation / bouncing ball
+
 ## Week 29 (2020)
 
 - [x] Spacecraft (SebastianGuadalupe)
