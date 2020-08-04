@@ -16,6 +16,8 @@
 - http://khalilghorbal.info/assets/pdf/papers/cav2010.pdf
 - 
 
+- [Invariant, Viability and Discriminating Kernel Under-Approximation via Zonotope Scaling](https://arxiv.org/abs/1901.01006) Ian M. Mitchell, Jacob Budzis, Andriy Bolyachevets
+
 ## Polynomial zonotopes
 
 - https://arxiv.org/abs/1901.01780
