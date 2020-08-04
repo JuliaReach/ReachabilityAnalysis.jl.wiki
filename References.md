@@ -7,6 +7,9 @@
 
 ## Zonotopes
 
+- [Reachability of Uncertain Linear Systems Using Zonotopes](http://www-ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2005.pdf) Antoine Girard
+- [Computing Reachable Sets of Hybrid Systems Using a Combination of Zonotopes and Polytopes](https://mediatum.ub.tum.de/doc/1287515/893367.pdf). Matthias Althoff,  Olaf Stursberg, and Martin Buss
+
 - Combining zonotopes and support functions for efficient reachability analysis of linear systems
 - http://ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2006a.pdf
 - http://www.lsv.fr/~fribourg/MPRI_2019_Girard_Zonotopes.pdf
