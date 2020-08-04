@@ -133,6 +133,9 @@ inequalities
 - [Reachability as a Unifying Framework for Computing Helicopter Safe Operating Conditions and Autonomous Emergency Landing](https://arxiv.org/abs/2005.07875)
 ---
 
+- [Robust optimal control using dynamic programming and guaranteed Euler's method](https://arxiv.org/abs/2007.13644)
+Jawher Jerray, Laurent Fribourg, Étienne André
+
 
 ### Theses
 
