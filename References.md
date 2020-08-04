@@ -131,6 +131,9 @@ inequalities
 
 
 - [Reachability as a Unifying Framework for Computing Helicopter Safe Operating Conditions and Autonomous Emergency Landing](https://arxiv.org/abs/2005.07875)
+
+- [Computing Safe Sets of Linear Sampled-Data Systems](https://ieeexplore.ieee.org/abstract/document/9116957/authors). Felix Gruber, Matthias Althoff 
+
 ---
 
 - [Robust optimal control using dynamic programming and guaranteed Euler's method](https://arxiv.org/abs/2007.13644)
