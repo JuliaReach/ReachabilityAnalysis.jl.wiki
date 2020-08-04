@@ -1,4 +1,4 @@
-### **The curated list of references can be found in https://juliareach.github.io/ReachabilityAnalysis.jl/dev/references/**
+### **A curated list of references can be found in https://juliareach.github.io/ReachabilityAnalysis.jl/dev/references/**
 
 
 ## Support functions
@@ -7,6 +7,7 @@
 
 ## Zonotopes
 
+- Combining zonotopes and support functions for efficient reachability analysis of linear systems
 - http://ljk.imag.fr/membres/Antoine.Girard/Publications/hscc2006a.pdf
 - http://www.lsv.fr/~fribourg/MPRI_2019_Girard_Zonotopes.pdf
 - http://khalilghorbal.info/assets/pdf/papers/cav2010.pdf
@@ -131,6 +132,7 @@ inequalities
 
 - [Reachability as a Unifying Framework for Computing Helicopter Safe Operating Conditions and Autonomous Emergency Landing](https://arxiv.org/abs/2005.07875)
 ---
+
 
 ### Theses
 
