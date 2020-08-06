@@ -3,7 +3,7 @@
 - Convergent Under-Approximations of Reachable Sets and
 Tubes for Linear Uncertain Systems. M. Serry. https://arxiv.org/pdf/2002.04086.pdf
 
-- Reachability Analysis of Large Linear Systems withb Uncertain Inputs in the Krylov Subspace. Matthias Althoff. https://arxiv.org/pdf/1712.00369.pdf
+- Reachability Analysis of Large Linear Systems with Uncertain Inputs in the Krylov Subspace. Matthias Althoff. https://arxiv.org/pdf/1712.00369.pdf
 
 
 ## Nonlinear
