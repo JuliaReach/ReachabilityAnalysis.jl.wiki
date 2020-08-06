@@ -10,8 +10,10 @@
 - https://github.com/Emmanuel-R8/COVID-19-Julia
 - https://covid19ai.maths.cam.ac.uk/research
 
-### Notebook
+### Notebooks
 
 - https://github.com/mforets/escritoire/blob/master/2020/Week13/covid19-model.ipynb
+
+### Packages
 
 - https://github.com/AnderGray/SIR_Stochastic
