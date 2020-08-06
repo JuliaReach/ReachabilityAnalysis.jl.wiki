@@ -12,5 +12,7 @@ Tubes for Linear Uncertain Systems. M. Serry. https://arxiv.org/pdf/2002.04086.p
 
 ## Delay DEs
 
-- https://arxiv.org/pdf/1812.11718.pdf
-- https://www.springerprofessional.de/en/safe-over-and-under-approximation-of-reachable-sets-for-delay-di/14961066
+- Over- and Under-Approximating Reach Sets for Perturbed Delay Differential Equations. Bai Xue, Qiuye Wang, Shenghua Feng and Naijun Zhan
+ https://arxiv.org/pdf/1812.11718.pdf
+
+- Safe Over- and Under-Approximation of Reachable Sets for Delay Differential Equations. https://www.springerprofessional.de/en/safe-over-and-under-approximation-of-reachable-sets-for-delay-di/14961066
