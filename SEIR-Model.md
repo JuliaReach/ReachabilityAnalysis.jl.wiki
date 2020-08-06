@@ -13,7 +13,9 @@
 ### Notebooks
 
 - https://github.com/mforets/escritoire/blob/master/2020/Week13/covid19-model.ipynb
+- https://nbviewer.jupyter.org/github/djsegal/SimplePlots.jl/blob/master/binder/covid-19.ipynb
 
 ### Packages
 
 - https://github.com/AnderGray/SIR_Stochastic
+
