@@ -14,3 +14,4 @@
 
 - https://github.com/mforets/escritoire/blob/master/2020/Week13/covid19-model.ipynb
 
+- https://github.com/AnderGray/SIR_Stochastic
