@@ -16,3 +16,7 @@ Tubes for Linear Uncertain Systems. M. Serry. https://arxiv.org/pdf/2002.04086.p
  https://arxiv.org/pdf/1812.11718.pdf
 
 - Safe Over- and Under-Approximation of Reachable Sets for Delay Differential Equations. https://www.springerprofessional.de/en/safe-over-and-under-approximation-of-reachable-sets-for-delay-di/14961066
+
+## Impulsive systems
+
+- Safety Verification for Impulsive Systems. Petro Feketa ∗ Sergiy Bogomolov ∗∗ Thomas Meurer ∗
