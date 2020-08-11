@@ -15,6 +15,10 @@
 
 - https://docs.juliadiffeq.org/latest/features/ensemble/
 
+### Benchmarks
+
+- [Torchdiffeq vs DifferentialEquations.jl (/ DiffEqFlux.jl) Neural ODE Compatible Solver Benchmarks](https://gist.github.com/ChrisRackauckas/cc6ac746e2dfd285c28e0584a2bfd320)
+
 ## Uncertainty Quantification
 
 - https://tutorials.sciml.ai/html/DiffEqUncertainty/02-AD_and_optimization.html
