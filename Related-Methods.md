@@ -26,6 +26,10 @@
 
 - [Torchdiffeq vs DifferentialEquations.jl (/ DiffEqFlux.jl) Neural ODE Compatible Solver Benchmarks](https://gist.github.com/ChrisRackauckas/cc6ac746e2dfd285c28e0584a2bfd320)
 
+### EAGO
+
+- https://www.tandfonline.com/doi/figure/10.1080/10556788.2020.1786566?scroll=top&needAccess=true
+- https://www.x-mol.com/paper/5898602
 
 
 
