@@ -6,6 +6,8 @@
 - https://discourse.julialang.org/t/differentialequations-sanity-check/35517
 - https://github.com/JuliaDiffEq/OrdinaryDiffEq.jl/issues/1060
 - https://discourse.julialang.org/t/plot-sol-with-time-transformation/34696
+- https://discourse.julialang.org/t/regime-estimation-for-parameter-space-of-small-system/41588/2
+- https://discourse.julialang.org/t/differentialequations-and-a-phase-angle-variable/43449
 
 ### Tutorials
 
