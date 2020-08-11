@@ -7,4 +7,4 @@
 ## Tutorial videos
 
 - JuliaCon 2020 | Calculating with Sets: Interval Methods in Julia
-. David P. Sanders. [link](https://www.youtube.com/watch?v=LAuRCy9jUU8)
+. David P. Sanders. [link](https://www.youtube.com/watch?v=LAuRCy9jUU8), [github repo](https://github.com/dpsanders/IntervalsJuliaCon2020)
