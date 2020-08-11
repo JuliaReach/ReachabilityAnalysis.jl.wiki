@@ -5,6 +5,7 @@ Tubes for Linear Uncertain Systems. M. Serry. https://arxiv.org/pdf/2002.04086.p
 
 - Reachability Analysis of Large Linear Systems with Uncertain Inputs in the Krylov Subspace. Matthias Althoff. https://arxiv.org/pdf/1712.00369.pdf
 
+- Wetzlinger, M., Kochdumper, N., & Althoff, M. (2020). Adaptive Parameter Tuning for Reachability Analysis of Linear Systems. arXiv preprint arXiv:2006.12091.
 
 ## Nonlinear
 
