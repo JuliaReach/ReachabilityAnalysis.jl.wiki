@@ -14,6 +14,10 @@
 - https://discourse.julialang.org/t/regime-estimation-for-parameter-space-of-small-system/41588/2
 - https://discourse.julialang.org/t/differentialequations-and-a-phase-angle-variable/43449
 
+## SDEs
+
+- https://discourse.julialang.org/t/multithreading-not-giving-noticeable-advantage-when-running-parallel-functions/44830
+
 ### Tutorials
 
 - - https://sam-dolan.staff.shef.ac.uk/mas212/notebooks/ODE_Example.html
