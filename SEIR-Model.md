@@ -19,3 +19,8 @@
 
 - https://github.com/AnderGray/SIR_Stochastic
 
+---
+
+- https://github.com/ChrisRackauckas/universal_differential_equations/tree/master/SEIR_exposure
+- https://science.sciencemag.org/content/sci/368/6490/489.full.pdf
+
