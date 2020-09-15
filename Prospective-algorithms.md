@@ -21,3 +21,31 @@ Tubes for Linear Uncertain Systems. M. Serry. https://arxiv.org/pdf/2002.04086.p
 ## Impulsive systems
 
 - Safety Verification for Impulsive Systems. Petro Feketa ∗ Sergiy Bogomolov ∗∗ Thomas Meurer ∗
+
+----
+
+Examples section:
+
+https://github.com/JuliaReach/Reachability.jl/pull/162/files
+
+XFZ18:
+
+https://github.com/JuliaReach/Reachability.jl/pull/502/files
+https://github.com/JuliaReach/Reachability.jl/issues/449
+
+Parallel:
+
+https://github.com/JuliaReach/Reachability.jl/pull/236
+
+NLN Invariant:
+
+https://github.com/JuliaReach/Reachability.jl/pull/595/files
+
+Using References:
+
+https://github.com/JuliaLang/julia/blob/46ce4d79337bdd257ee2e3d2f4bb1c55ff0a5030/stdlib/LinearAlgebra/src/dense.jl#L1277-L1322
+
+User API:
+
+https://github.com/JuliaIntervals/IntervalOptimisation.jl/issues/24#issuecomment-565145633
+
