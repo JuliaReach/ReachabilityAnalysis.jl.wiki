@@ -11,6 +11,8 @@ Tubes for Linear Uncertain Systems. M. Serry. https://arxiv.org/pdf/2002.04086.p
 
 - Incremental affine abstractions for nonlinear systems. Syed M. Hassaan, Mohammad Khajenejad, Spencer Jensen, Qiang Shen and Sze Zheng Yong. https://arxiv.org/pdf/2004.01408.pdf
 
+- Thabet, R. E. H., Combastel, C., Raissi, T., Ramdani, N., & Zolghadri, A. (2014, June). Computing reachable sets for nonlinear systems in presence of bounded uncertainties. In 2014 European Control Conference (ECC) (pp. 227-233). IEEE.
+
 ## Delay DEs
 
 - Over- and Under-Approximating Reach Sets for Perturbed Delay Differential Equations. Bai Xue, Qiuye Wang, Shenghua Feng and Naijun Zhan
