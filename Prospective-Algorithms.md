@@ -7,6 +7,8 @@ Tubes for Linear Uncertain Systems. M. Serry. https://arxiv.org/pdf/2002.04086.p
 
 - Wetzlinger, M., Kochdumper, N., & Althoff, M. (2020). Adaptive Parameter Tuning for Reachability Analysis of Linear Systems. arXiv preprint arXiv:2006.12091.
 
+- Han, Zhi, and Bruce H. Krogh. "Reachability analysis of large-scale affine systems using low-dimensional polytopes." International Workshop on Hybrid Systems: Computation and Control. Springer, Berlin, Heidelberg, 2006. [article](https://link.springer.com/chapter/10.1007/11730637_23)
+
 ## Nonlinear
 
 - Incremental affine abstractions for nonlinear systems. Syed M. Hassaan, Mohammad Khajenejad, Spencer Jensen, Qiang Shen and Sze Zheng Yong. https://arxiv.org/pdf/2004.01408.pdf
