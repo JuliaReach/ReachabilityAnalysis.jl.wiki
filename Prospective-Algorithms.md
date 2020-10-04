@@ -15,6 +15,8 @@ Tubes for Linear Uncertain Systems. M. Serry. [pdf](https://arxiv.org/pdf/2002.0
 
 - Thabet, R. E. H., Combastel, C., Raissi, T., Ramdani, N., & Zolghadri, A. (2014, June). Computing reachable sets for nonlinear systems in presence of bounded uncertainties. In 2014 European Control Conference (ECC) (pp. 227-233). IEEE.
 
+- Dang, Thao, Tommaso Dreossi, and Carla Piazza. "Parameter synthesis using parallelotopic enclosure and applications to epidemic models." International Workshop on Hybrid Systems Biology. Springer, Cham, 2014. [pdf](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.707.7012&rep=rep1&type=pdf)
+
 ## Delay DEs
 
 - Over- and Under-Approximating Reach Sets for Perturbed Delay Differential Equations. Bai Xue, Qiuye Wang, Shenghua Feng and Naijun Zhan
