@@ -55,3 +55,8 @@ User API:
 
 https://github.com/JuliaIntervals/IntervalOptimisation.jl/issues/24#issuecomment-565145633
 
+
+## Mixed-monotonicity
+
+- Improving the Fidelity of Mixed-Monotone Reachable Set Approximations via State Transformations (2020).
+Matthew Abate, Samuel Coogan. [pdf](https://arxiv.org/abs/2010.01065)
