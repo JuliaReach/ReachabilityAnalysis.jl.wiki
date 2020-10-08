@@ -36,7 +36,7 @@ Is some tool missing? Feel free to open an issue!
 |SpaceEx| hybrid automata with linear dynamics,   support function-based flowpipe construction|[Le 09, FLD+11]|C++|
 |SymReach||||
 |STRONG||[[DRJ13](https://link.springer.com/chapter/10.1007/978-3-642-40196-1_13)]||
-|TIRA||https://arxiv.org/pdf/1902.05204.pdf|Matlab|
+|TIRA||[arxiv](https://arxiv.org/pdf/1902.05204.pdf), [doi](https://dl.acm.org/doi/10.1145/3302504.3311808)|Matlab|
 |XSpeed||||
 
 # MORE
