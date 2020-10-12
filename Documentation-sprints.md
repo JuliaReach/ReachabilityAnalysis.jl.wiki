@@ -1,3 +1,31 @@
+## More FAQ
+
+### Can I use my models defined in the `DifferentialEquations.jl` format?
+
+
+### Can I apply reachability on models defined by `ModelingToolkit.jl`?
+
+At the moment the library partially su
+It is planned to add growing support for models defined using
+[ModelingToolkit.jl](https://github.com/SciML/ModelingToolkit.jl)'s
+intermediate representation (IR).
+
+### What are some of the open problems in the field?
+
+
+### How does this library compare to other tools?
+
+
+
+### I tried things out, but still have questions..
+
+
+### Can I contribute to this library?
+
+
+--------
+
+
 ## Week 30 (2020)
 
 - [ ] Lotka-Volterra with tangential crossing
