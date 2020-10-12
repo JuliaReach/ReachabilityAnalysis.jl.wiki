@@ -9,6 +9,8 @@
 - https://discourse.julialang.org/t/loading-covid-19-csv-data/35820
 - https://github.com/Emmanuel-R8/COVID-19-Julia
 - https://covid19ai.maths.cam.ac.uk/research
+- https://doktormike.gitlab.io/post/covid-19/s
+
 
 ### Notebooks
 
