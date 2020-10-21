@@ -152,4 +152,6 @@ Jawher Jerray, Laurent Fribourg, Étienne André
 
 ## Courses
 
-- Verification of Hybrid Systems, Goran Frehse, Universite Grenoble 1, Verimag, with work from Thao Dang, Antoine Girard and Colas Le Guernic, MOVEP’08, June 25, 2008. [pdf](http://www-verimag.imag.fr/~frehse/movep08_frehse_verif_course.pdf)
+- Verification of Hybrid Systems, Goran Frehse, Universite Grenoble 1, Verimag, with work from Thao Dang, Antoine Girard and Colas Le Guernic, MOVEP’08, June 25, 2008. [slides](http://www-verimag.imag.fr/~frehse/movep08_frehse_verif_course.pdf)
+
+- Formal Verification of Piecewise Affine Hybrid Systems. Goran Frehse. DigiCosme Spring School, May 12, 2016. [slides](file:///home/mforets/Downloads/Pr%C3%A9sentation%20-%20SpringSchool_Goran%20Frehse_052016.pdf).
