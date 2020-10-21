@@ -148,3 +148,8 @@ Jawher Jerray, Laurent Fribourg, Étienne André
 ### Theses
 
 - [EFFICIENT POLYHEDRAL STATE SET REPRESENTATIONS FOR HYBRID SYSTEMS REACHABILITY ANALYSIS.](https://ths.rwth-aachen.de/wp-content/uploads/sites/4/tse_master.pdf). P. Tse.
+
+
+## Courses
+
+- Verification of Hybrid Systems, Goran Frehse, Universite Grenoble 1, Verimag, with work from Thao Dang, Antoine Girard and Colas Le Guernic, MOVEP’08, June 25, 2008. [pdf](http://www-verimag.imag.fr/~frehse/movep08_frehse_verif_course.pdf)
