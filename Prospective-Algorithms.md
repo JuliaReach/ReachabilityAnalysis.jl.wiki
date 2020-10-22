@@ -7,6 +7,8 @@
 
 - Han, Zhi, and Bruce H. Krogh. "Reachability analysis of large-scale affine systems using low-dimensional polytopes." International Workshop on Hybrid Systems: Computation and Control. Springer, Berlin, Heidelberg, 2006. [article](https://link.springer.com/chapter/10.1007/11730637_23)
 
+- http://www-verimag.imag.fr/~maler/Papers/zonotope.pdf (underapprox)
+
 ### Linear Time-Varying
 
 - **[LTV]**  **[SF]** Convergent Under-Approximations of Reachable Sets and
