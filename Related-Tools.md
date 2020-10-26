@@ -34,7 +34,7 @@ Is some tool missing? Feel free to open an issue!
 |PHAVer|hybrid automata, conservative abstraction, polyhedral computation| [Fre05a, Fre05b] [pdf](https://drive.google.com/file/d/0By5Nhm0s_V1cNG1Na21CWEthOTg/view)||
 |PIRK||[pdf](https://link.springer.com/chapter/10.1007/978-3-030-53288-8_27)||
 |[Simulate.jl](https://pbayer.github.io/Simulate.jl/dev/)||Julia|
-|SpaceEx| hybrid automata with linear dynamics,   support function-based flowpipe construction|[Le 09, FLD+11]|C++|
+|SpaceEx| hybrid automata with linear dynamics,   support function-based flowpipe construction|[Le 09, FLD+11] [refs]([SpaceEx](http://spaceex.imag.fr/documentation/publications/spaceex-scalable-verification-hybrid-systems-34))|C++|
 |SymReach||||
 |STRONG||[[DRJ13](https://link.springer.com/chapter/10.1007/978-3-642-40196-1_13)]||
 |TIRA||[arxiv](https://arxiv.org/pdf/1902.05204.pdf), [doi](https://dl.acm.org/doi/10.1145/3302504.3311808)|Matlab|
