@@ -71,6 +71,10 @@ inequalities
 
 - https://www.researchgate.net/publication/318857410_Time-Triggered_Conversion_of_Guards_for_Reachability_Analysis_of_Hybrid_Automata
 
+## Hamilton-Jacobi
+
+- http://www.eeci-institute.eu/pdf/M01/04_hjTheory.pdf
+
 ## Other
 
 - https://arxiv.org/abs/2001.00080
