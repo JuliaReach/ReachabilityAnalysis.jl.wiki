@@ -39,7 +39,7 @@ Is some tool missing? Feel free to open an issue!
 |SymReach||||
 |STRONG||[[DRJ13](https://link.springer.com/chapter/10.1007/978-3-642-40196-1_13)]||
 |TIRA||[arxiv](https://arxiv.org/pdf/1902.05204.pdf), [doi](https://dl.acm.org/doi/10.1145/3302504.3311808)|Matlab|
-|XSpeed||||
+|XSpeed||[pdf](https://ti.tuwien.ac.at/cps/people/grosu/files/hvc15-2.pdf), [slides](http://xspeed.nitmeghalaya.in/XSpeed-ppt.pdf)||
 
 # MORE
 
