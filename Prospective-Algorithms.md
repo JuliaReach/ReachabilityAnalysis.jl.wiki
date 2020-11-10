@@ -9,6 +9,8 @@
 
 - http://www-verimag.imag.fr/~maler/Papers/zonotope.pdf (underapprox)
 
+- Ghosh, Bineet, and Parasara Sridhar Duggirala. "Robust reachable set: Accounting for uncertainties in linear dynamical systems." ACM Transactions on Embedded Computing Systems (TECS) 18.5s (2019): 1-22. [article](https://dl.acm.org/doi/abs/10.1145/3358229)
+
 ### Linear Time-Varying
 
 - **[LTV]**  **[SF]** Convergent Under-Approximations of Reachable Sets and
