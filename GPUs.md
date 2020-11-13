@@ -14,7 +14,7 @@ Two main approaches to leveraging GPUs:
     - Decompose the problem (computing the support in a given direction; in parallel over all directions) and execute the algorithm as a kernel on the GPU.
     - If there is no thread divergence and little memory transfer, the speedup is linear in the number of GPU cores. << major gain
 
-How to compute the support function in a kernel?
+Challenges to computing the support function in a kernel:
 
 - Potential obstacle: SIMD architecture: operations are only parallel on data, with all cores in a block either executing the same instruction or waiting.
 
