@@ -12,6 +12,7 @@ Is some tool missing? Feel free to open an issue!
 |CORA/SX|||Matlab/C++|
 |d/dt|hybrid automata, orthogonal polyhedron-based flowpipe construction|[ADM02, Dan00]||
 |dReach|hybrid automata, interval verified integration, constraint solving|[Gao12, GKC13]||
+|[Dyonysos.jl](https://github.com/dionysos-dev/Dionysos.jl)||||
 |DynIbex||||
 |Ellipsoidal Toolbox| hybrid automaton with linear time-varying continuous dynamics, Ellipsoidal calculus|[KV06]||
 |[Flow*](https://flowstar.org/)|Taylor models|[web](https://flowstar.org/dowloads/), [docs](https://www.cs.colorado.edu/~xich8622/manual/manual-2.0.0.pdf)|C++|
