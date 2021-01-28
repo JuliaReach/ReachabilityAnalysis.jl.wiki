@@ -75,6 +75,10 @@ inequalities
 
 - http://www.eeci-institute.eu/pdf/M01/04_hjTheory.pdf
 
+## Runge-Kutta
+
+- https://hal.archives-ouvertes.fr/hal-01243053/document
+
 ## Other
 
 - https://arxiv.org/abs/2001.00080
