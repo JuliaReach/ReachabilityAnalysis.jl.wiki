@@ -1,1 +1,0 @@
-- Use MultivariatePolynomials interface (https://juliaalgebra.github.io/MultivariatePolynomials.jl/latest/#MultivariatePolynomials-1)
