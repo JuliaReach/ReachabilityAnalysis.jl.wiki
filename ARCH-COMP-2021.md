@@ -13,6 +13,8 @@ Article from 2020: https://easychair.org/publications/paper/DRpS
 - Daniel
 - Sebastian
 
+- https://github.com/mforets/escritoire/tree/master/2020/Week22/ARCH_COMP_2020_AFF/Gearbox
+
 ## NLN (Nonlinear)
 
 Article from 2020: https://easychair.org/publications/paper/nrdD
