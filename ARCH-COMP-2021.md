@@ -1,4 +1,4 @@
-CfP: 
+Call: https://cps-vo.org/group/ARCH/FriendlyCompetition
 
 ## AFF (Affine)
 
