@@ -1,5 +1,7 @@
 Call: https://cps-vo.org/group/ARCH/FriendlyCompetition
 
+Repository with benchmark models from 2020: https://github.com/verivital/ARCH-COMP2020
+
 ## AFF (Affine)
 
 Article from 2020: https://easychair.org/publications/paper/DRpS
