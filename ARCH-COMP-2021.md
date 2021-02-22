@@ -16,10 +16,7 @@ Article from 2020: https://easychair.org/publications/paper/DRpS
 
 Repo (private): https://github.com/JuliaReach/ARCH2021_AFF
 
-- Marcelo
-- Christian
-- Daniel
-- Sebastian
+Team: Marcelo, Christian, Daniel, Sebastian
 
 - https://github.com/mforets/escritoire/tree/master/2020/Week22/ARCH_COMP_2020_AFF/Gearbox
 
@@ -29,12 +26,7 @@ Article from 2020: https://easychair.org/publications/paper/nrdD
 
 Repo (private): https://github.com/JuliaReach/ARCH2021_NLN
 
-- Marcelo
-- Christian
-- Luis
-- David
-- Uziel
-- Daniel
+Team: Marcelo, Christian, Luis, David, Uziel, Daniel
 
 ## AI/NNCS (Artificial Intelligence / Neural network controlled system)
 
@@ -44,8 +36,4 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_AINNCS
 
 - https://github.com/JuliaReach/NeuralNetworkAnalysis.jl
 
-- Marcelo
-- Christian
-- Sebastian
-- David
-- Luis
+Team: Marcelo, Christian, Sebastian, David, Luis
