@@ -6,8 +6,8 @@ Next meeting: Thursday 4th March at 11am (GMT-3)
 
 Development sprints:
 
-- Mondays (every week) 14:00 to 17:00 (GMT-3): meet.google.com/ssh-rzgz-ypa
-- Thursdays (every week) 14:00 to 17:00 (GMT-3): meet.google.com/tnu-fbvr-mhd
+- Mondays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/ssh-rzgz-ypa](meet.google.com/ssh-rzgz-ypa)
+- Thursdays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/tnu-fbvr-mhd](meet.google.com/tnu-fbvr-mhd)
 
 
 ## AFF (Affine)
