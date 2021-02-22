@@ -14,6 +14,8 @@ Development sprints:
 
 Article from 2020: https://easychair.org/publications/paper/DRpS
 
+Repo (private): https://github.com/JuliaReach/ARCH2021_AFF
+
 - Marcelo
 - Christian
 - Daniel
@@ -25,6 +27,8 @@ Article from 2020: https://easychair.org/publications/paper/DRpS
 
 Article from 2020: https://easychair.org/publications/paper/nrdD
 
+Repo (private): https://github.com/JuliaReach/ARCH2021_NLN
+
 - Marcelo
 - Christian
 - Luis
@@ -35,6 +39,8 @@ Article from 2020: https://easychair.org/publications/paper/nrdD
 ## AI/NNCS (Artificial Intelligence / Neural network controlled system)
 
 Article from 2020: https://easychair.org/publications/paper/Jvwg
+
+Repo (private): https://github.com/JuliaReach/ARCH2021_AINNCS
 
 - https://github.com/JuliaReach/NeuralNetworkAnalysis.jl
 
