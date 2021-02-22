@@ -4,7 +4,7 @@ Repository with benchmark models from 2020: https://github.com/verivital/ARCH-CO
 
 Next meeting: Thursday 4th March at 11am (GMT-3)
 
-Weekly calls:
+Development sprints:
 
 - Mondays (every week) 14:00 to 17:00 (GMT-3): meet.google.com/ssh-rzgz-ypa
 - Thursdays (every week) 14:00 to 17:00 (GMT-3): meet.google.com/tnu-fbvr-mhd
