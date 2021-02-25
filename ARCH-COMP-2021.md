@@ -20,6 +20,8 @@ Team: Marcelo, Christian, Daniel, Sebastian
 
 - https://github.com/mforets/escritoire/tree/master/2020/Week22/ARCH_COMP_2020_AFF/Gearbox
 
+TODO: define leader (Attends all meetings, leads repeatability evaluation)
+
 ## NLN (Nonlinear)
 
 Article from 2020: https://easychair.org/publications/paper/nrdD
@@ -27,6 +29,8 @@ Article from 2020: https://easychair.org/publications/paper/nrdD
 Repo (private): https://github.com/JuliaReach/ARCH2021_NLN
 
 Team: Marcelo, Christian, Luis, David, Uziel, Daniel
+
+TODO: define leader (Attends all meetings, leads repeatability evaluation)
 
 ## AI/NNCS (Artificial Intelligence / Neural network controlled system)
 
@@ -37,3 +41,5 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_AINNCS
 - https://github.com/JuliaReach/NeuralNetworkAnalysis.jl
 
 Team: Marcelo, Christian, Sebastian, David, Luis
+
+TODO: define leader (Attends all meetings, leads repeatability evaluation)
