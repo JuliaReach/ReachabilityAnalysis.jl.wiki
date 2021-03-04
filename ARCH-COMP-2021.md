@@ -19,7 +19,7 @@ Article from 2020: https://easychair.org/publications/paper/DRpS
 
 Repo (private): https://github.com/JuliaReach/ARCH2021_AFF
 
-Team: Marcelo, Christian, Daniel, Sebastian
+Team: Marcelo, Christian, Daniel
 
 Team leader: Daniel
 
