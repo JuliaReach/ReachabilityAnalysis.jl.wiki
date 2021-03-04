@@ -11,6 +11,7 @@ Development sprints:
 
 Tasks of the group leader: attends all external meetings, leads repeatability evaluation, informs on new problem proposals.
 
+ ALSO: send an email to the organisers!
 
 ## AFF (Affine)
 
@@ -20,9 +21,11 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_AFF
 
 Team: Marcelo, Christian, Daniel, Sebastian
 
+Team leader: Daniel
+
 - https://github.com/mforets/escritoire/tree/master/2020/Week22/ARCH_COMP_2020_AFF/Gearbox
 
-TODO: define leader
+
 
 ## NLN (Nonlinear)
 
@@ -32,7 +35,7 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_NLN
 
 Team: Marcelo, Christian, Luis, David, Uziel, Daniel
 
-TODO: define leader
+Team leader: Marcelo
 
 ## AI/NNCS (Artificial Intelligence / Neural network controlled system)
 
@@ -44,4 +47,4 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_AINNCS
 
 Team: Marcelo, Christian, Sebastian, David, Luis
 
-TODO: define leader
+Team leader: Christian
