@@ -45,6 +45,6 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_AINNCS
 
 - https://github.com/JuliaReach/NeuralNetworkAnalysis.jl
 
-Team: Marcelo, Christian, Sebastian, David, Luis
+Team: Marcelo, Christian, Sebastian
 
 Team leader: Christian
