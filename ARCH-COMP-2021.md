@@ -9,6 +9,8 @@ Development sprints:
 - Mondays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/ssh-rzgz-ypa](meet.google.com/ssh-rzgz-ypa)
 - Thursdays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/tnu-fbvr-mhd](meet.google.com/tnu-fbvr-mhd)
 
+Tasks of the group leader: attends all external meetings, leads repeatability evaluation, informs on new problem proposals.
+
 
 ## AFF (Affine)
 
@@ -20,7 +22,7 @@ Team: Marcelo, Christian, Daniel, Sebastian
 
 - https://github.com/mforets/escritoire/tree/master/2020/Week22/ARCH_COMP_2020_AFF/Gearbox
 
-TODO: define leader (Attends all meetings, leads repeatability evaluation)
+TODO: define leader
 
 ## NLN (Nonlinear)
 
@@ -30,7 +32,7 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_NLN
 
 Team: Marcelo, Christian, Luis, David, Uziel, Daniel
 
-TODO: define leader (Attends all meetings, leads repeatability evaluation)
+TODO: define leader
 
 ## AI/NNCS (Artificial Intelligence / Neural network controlled system)
 
@@ -42,4 +44,4 @@ Repo (private): https://github.com/JuliaReach/ARCH2021_AINNCS
 
 Team: Marcelo, Christian, Sebastian, David, Luis
 
-TODO: define leader (Attends all meetings, leads repeatability evaluation)
+TODO: define leader
