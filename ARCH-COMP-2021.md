@@ -21,7 +21,8 @@ Team: Marcelo, Christian, Daniel
 
 Team leader: Daniel
 
-- https://github.com/mforets/escritoire/tree/master/2020/Week22/ARCH_COMP_2020_AFF/Gearbox
+- link to last year models
+    - [gearbox](https://github.com/mforets/escritoire/tree/master/2020/Week22/ARCH_COMP_2020_AFF/Gearbox)
 
 
 
