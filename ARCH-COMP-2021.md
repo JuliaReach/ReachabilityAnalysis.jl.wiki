@@ -11,8 +11,6 @@ Development sprints:
 
 Tasks of the group leader: attends all external meetings, leads repeatability evaluation, informs on new problem proposals.
 
- ALSO: send an email to the organisers!
-
 ## AFF (Affine)
 
 Article from 2020: https://easychair.org/publications/paper/DRpS
