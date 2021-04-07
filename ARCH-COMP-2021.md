@@ -2,7 +2,7 @@ Call: https://cps-vo.org/group/ARCH/FriendlyCompetition
 
 Repository with benchmark models from 2020: https://github.com/verivital/ARCH-COMP2020
 
-Next meeting: Thursday 7st April at 11am (GMT-3)
+Next meeting: Thursday 14st April at 11am (GMT-3)
 
 Development sprints:
 
