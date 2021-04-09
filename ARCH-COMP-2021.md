@@ -1,6 +1,6 @@
 Call: https://cps-vo.org/group/ARCH/FriendlyCompetition
 
-Repository with benchmark models from 2020: https://github.com/verivital/ARCH-COMP2020
+Repository with benchmark models from 2020: https://gitlab.com/goranf/ARCH-COMP
 
 Next meeting: Thursday 14st April at 11am (GMT-3): https://meet.google.com/vqp-gfsv-mrh
 
