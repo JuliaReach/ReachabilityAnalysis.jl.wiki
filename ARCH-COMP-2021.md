@@ -32,6 +32,8 @@ Article from 2020: https://easychair.org/publications/paper/nrdD
 
 Repo (private): https://github.com/JuliaReach/ARCH2021_NLN
 
+Deadline (final results): 8th June
+
 Team: Marcelo, Christian, Luis, David, Uziel, Daniel
 
 Team leader: Marcelo
