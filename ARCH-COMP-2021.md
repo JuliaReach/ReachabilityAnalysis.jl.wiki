@@ -6,8 +6,8 @@ Next meeting: TBA (GMT-3): https://meet.google.com/vqp-gfsv-mrh
 
 Development sprints:
 
-- Mondays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/ssh-rzgz-ypa](meet.google.com/ssh-rzgz-ypa)
-- Thursdays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/tnu-fbvr-mhd](meet.google.com/tnu-fbvr-mhd)
+- Mondays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/ssh-rzgz-ypa](https://meet.google.com/ssh-rzgz-ypa)
+- Thursdays (every week) 14:00 to 17:00 (GMT-3): [meet.google.com/tnu-fbvr-mhd](https://meet.google.com/tnu-fbvr-mhd)
 
 Tasks of the group leader: attends all external meetings, leads repeatability evaluation, informs on new problem proposals.
 
