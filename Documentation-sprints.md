@@ -1,6 +1,6 @@
 ## Questions
 
-- How to check at what time solution crosses some threshold value? 
+- How to check at what time a solution crosses some threshold value? 
 
 ## More FAQ
 
