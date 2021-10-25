@@ -1,3 +1,7 @@
+Q:
+
+- How to check at what time solution crosses some threshold value? 
+
 ## More FAQ
 
 ### Can I use my models defined in the `DifferentialEquations.jl` format?
