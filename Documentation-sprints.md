@@ -1,6 +1,8 @@
 ## Questions
 
-- How to check at what time a solution crosses some threshold value? 
+- How to check at what time a solution crosses some threshold value?
+
+- How to reset a variable in a hybrid system, eg. time, see RC model with square wave input
 
 ## More FAQ
 
